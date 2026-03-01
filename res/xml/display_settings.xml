@@ -80,6 +80,11 @@
             settings:controller="com.android.settings.display.FoldLockBehaviorPreferenceController"
             settings:keywords="@string/keywords_fold_lock_behavior" />
 
+        <SwitchPreferenceCompat
+            android:key="pocket_judge"
+            android:title="@string/proximity_wake_title"
+            android:summary="@string/proximity_wake_summary" />
+
         <com.android.settingslib.RestrictedPreference
             android:key="screen_timeout"
             android:title="@string/screen_timeout"

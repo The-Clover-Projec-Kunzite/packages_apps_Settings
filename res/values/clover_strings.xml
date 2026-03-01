@@ -320,4 +320,8 @@
     <string name="clover_aod_timeout_2_minutes">2 minutes</string>
     <string name="clover_aod_timeout_5_minutes">5 minutes</string>
 
+    <!-- Pocket mode -->
+    <string name="proximity_wake_title">Prevent accidental wake-up</string>
+    <string name="proximity_wake_summary">Check the proximity sensor prior to waking up screen</string>
+
 </resources>

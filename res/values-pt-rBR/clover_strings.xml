@@ -269,7 +269,7 @@
     <string name="doze_double_tap_summary">Toque duas vezes na tela para verificar as notificações</string>
 
     <!-- Forçar LTE_CA -->
-    <string name="force_lte_ca_title">Agregação de portadoras (LTE-A)</string>
+    <string name="force_lte_ca_title">Agregar Frequências</string>
     <string name="force_lte_ca_summary">Melhora a velocidade do 4G combinando as faixas de frequência compatíveis</string>
 
     <!-- Substituir restrição de localização simulada -->
@@ -285,7 +285,20 @@
     <string name="use_gpu_for_screen_composition_summary">Selecione os apps que devem desativar as sobreposições de hardware durante o uso</string>
 
     <!-- Ocultar captura de tela e ignorar status de janela segura -->
-    <string name="screen_capture_controls_title">Controles de captura de tela</string>
+    <string name="screen_capture_controls_title">Controle de captura de tela</string>
     <string name="screen_capture_controls_summary">Gerencie como as capturas de tela funcionam. Você pode ocultar o status de captura e permitir capturas em apps protegidos. Em alguns casos, isso pode causar vazamentos de privacidade.</string>
+
+    <!-- Modo bolso -->
+    <string name="proximity_wake_title">Evitar ativação acidental</string>
+    <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
+
+    <string name="clover_aod_timeout_title">Tempo limite do AOD</string>
+    <string name="clover_aod_timeout_purpose">Escolha por quanto tempo a Tela sempre ativa permanece ligada após o bloqueio do telefone.</string>
+    <string name="clover_aod_timeout_never">Nunca</string>
+    <string name="clover_aod_timeout_10_seconds">10 segundos</string>
+    <string name="clover_aod_timeout_30_seconds">30 segundos</string>
+    <string name="clover_aod_timeout_1_minute">1 minuto</string>
+    <string name="clover_aod_timeout_2_minutes">2 minutos</string>
+    <string name="clover_aod_timeout_5_minutes">5 minutos</string>
 
 </resources>

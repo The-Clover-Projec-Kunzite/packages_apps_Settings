@@ -288,10 +288,7 @@
     <string name="screen_capture_controls_title">Controle de captura de tela</string>
     <string name="screen_capture_controls_summary">Gerencie como as capturas de tela funcionam. Você pode ocultar o status de captura e permitir capturas em apps protegidos. Em alguns casos, isso pode causar vazamentos de privacidade.</string>
 
-    <!-- Modo bolso -->
-    <string name="proximity_wake_title">Evitar ativação acidental</string>
-    <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
-
+    <!-- Limite AOD -->
     <string name="clover_aod_timeout_title">Tempo limite do AOD</string>
     <string name="clover_aod_timeout_purpose">Escolha por quanto tempo a Tela sempre ativa permanece ligada após o bloqueio do telefone.</string>
     <string name="clover_aod_timeout_never">Nunca</string>
@@ -300,5 +297,118 @@
     <string name="clover_aod_timeout_1_minute">1 minuto</string>
     <string name="clover_aod_timeout_2_minutes">2 minutos</string>
     <string name="clover_aod_timeout_5_minutes">5 minutos</string>
+    
+    <!-- Painel de volume -->
+    <string name="clover_volume_panel_position_title">Posição do painel de volume</string>
+    <string name="clover_volume_panel_position_default">Padrão do dispositivo</string>
+    <string name="clover_volume_panel_position_left">Esquerda</string>
+    <string name="clover_volume_panel_position_right">Direita</string>
+
+    <!-- Modo bolso -->
+    <string name="proximity_wake_title">Evitar ativação acidental</string>
+    <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
+
+    <!-- Configuração de spoofing -->
+    <string name="spoof_settings_title">Spoofing</string>
+    <string name="auto_select">Seleção automática</string>
+    <string name="clear_search">Limpar pesquisa</string>
+    <string name="hide_system_apps">Ocultar apps do sistema</string>
+    <string name="ok">OK</string>
+    <string name="search">Pesquisar</string>
+    <string name="search_apps">Pesquisar apps</string>
+    <string name="show_system_apps">Mostrar apps do sistema</string>
+    <string name="system_badge">SIS</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Gerenciar atestado do Play Integrity e propriedades de dispositivo do PIF</string>
+    <string name="pif_status">Status</string>
+    <string name="pif_active_config">Configuração ativa</string>
+    <string name="pif_no_config">Nenhuma configuração carregada</string>
+    <string name="pif_config_loaded">Configuração carregada</string>
+    <string name="pif_fetch_pixel_beta">Buscar fingerprint do Pixel Beta</string>
+    <string name="pif_fetch_pixel_beta_summary">Baixar o fingerprint mais recente do Pixel Beta do Google</string>
+    <string name="pif_fetching">Buscando do Google\u2026</string>
+    <string name="pif_fetched_model">Fingerprint obtido para %s</string>
+    <string name="pif_import_config">Importar configuração</string>
+    <string name="pif_import_config_summary">Importar configuração do PIF de um arquivo</string>
+    <string name="pif_imported_as">Importado como %s</string>
+    <string name="pif_delete_config">Excluir configuração ativa</string>
+    <string name="pif_delete_config_summary">Remover o arquivo de configuração ativo no momento</string>
+    <string name="pif_delete_title">Excluir %s?</string>
+    <string name="pif_delete_message">Este arquivo de configuração será removido permanentemente.</string>
+    <string name="pif_delete">Excluir</string>
+    <string name="pif_deleted">%s excluído</string>
+    <string name="pif_settings">Configurações</string>
+    <string name="pif_spoof_photos">Simular Google Fotos</string>
+    <string name="pif_spoof_photos_summary">Backup ilimitado na qualidade original</string>
+    <string name="pif_config_details">Detalhes da configuração</string>
+    <string name="pif_failed">Falha: %s</string>
+    <string name="pif_select_device">Selecionar dispositivo</string>
+    <string name="pif_generating">Gerando configuração\u2026</string>
+    <string name="pif_footer_title">Aprovação no basic integrity</string>
+    <string name="pif_footer_body">1. Toque em \"Buscar fingerprint do Pixel Beta\" e selecione um dispositivo na lista disponível.\n2. Se nenhum dispositivo for encontrado, importe uma configuração funcional do PIF de uma fonte confiável. Arquivos de configuração não são fornecidos; você precisa encontrar um por conta própria.\n3. Verifique novamente o status do Play Integrity.\n\nSempre exclua a configuração ativa antes de carregar uma nova. Carregar uma configuração do PIF expirada fará com que o strong integrity via TrickyStore falhe, mesmo com um keybox válido.</string>
+    <string name="pif_select_channel">Selecionar canal</string>
+    <string name="pif_channel_latest_release">Versão mais recente</string>
+    <string name="pif_channel_canary_release">Versão Canary</string>
+    <string name="tricky_store_title">TrickyStore</string>
+    <string name="tricky_store_summary">Gerenciar keybox e apps alvo para atestado de strong integrity</string>
+    <string name="ts_keybox_management">Gerenciamento de keybox</string>
+    <string name="ts_import_keybox">Importar keybox</string>
+    <string name="ts_no_keybox">Nenhum keybox instalado</string>
+    <string name="ts_keybox_installed">Keybox instalado</string>
+    <string name="ts_keybox_imported">Keybox importado com sucesso</string>
+    <string name="ts_delete_keybox">Excluir keybox</string>
+    <string name="ts_delete_keybox_summary">Remover arquivo de keybox</string>
+    <string name="ts_delete_keybox_title">Excluir keybox?</string>
+    <string name="ts_delete_keybox_message">O arquivo de keybox será removido permanentemente.</string>
+    <string name="ts_keybox_deleted">Keybox excluído</string>
+    <string name="ts_target_configuration">Configuração de alvos</string>
+    <string name="ts_manage_target_apps">Gerenciar apps alvo</string>
+    <string name="ts_no_targets">Nenhum app alvo configurado</string>
+    <string name="ts_target_apps_count">%d apps configurados</string>
+    <string name="ts_import_target_list">Importar lista de alvos</string>
+    <string name="ts_import_target_list_summary">Importar target.txt de um arquivo</string>
+    <string name="ts_target_list_imported">Lista de alvos importada</string>
+    <string name="ts_failed">Falha: %s</string>
+    <string name="ts_footer_title">Aprovação no strong integrity</string>
+    <string name="ts_footer_body">1. Obtenha um XML de keybox válido de uma fonte confiável. Keyboxes não são fornecidos; você precisa encontrar um por conta própria.\n2. Toque em \"Importar keybox\" e carregue o arquivo.\n3. Abra \"Gerenciar apps alvo\" e selecione o Google Play Services e a Google Play Store.\n4. Defina o modo de alvo como \"Leaf\" se o seu dispositivo tiver um TEE funcional; caso contrário, deixe em Auto.\n5. Verifique novamente o status do Play Integrity.\n\nSempre exclua o keybox existente antes de importar um novo. Se o Google revogar um keybox, ele ainda poderá permitir a aprovação até o device integrity, embora o strong integrity falhe.</string>
+    <string name="ts_verification_mode">Modo de verificação</string>
+    <string name="ts_verification_mode_auto">Auto</string>
+    <string name="ts_verification_auto_count">%1$d auto</string>
+    <string name="ts_verification_cert_count">%1$d cert</string>
+    <string name="ts_verification_leaf_count">%1$d leaf</string>
+    <string name="ts_patch_date_hint" translatable="false">YYYY-MM-DD</string>
+    <string name="ts_invalid_patch_date">Formato de data inválido. Use AAAA-MM-DD</string>
+    <string name="ts_security_patch">Data do patch de segurança</string>
+    <string name="ts_no_patch">Não definida (usando o padrão do dispositivo)</string>
+    <string name="ts_selected_count">%d selecionados</string>
+    <string name="ts_mode_auto">Auto</string>
+    <string name="ts_mode_leaf">Leaf</string>
+    <string name="ts_mode_cert">Cert</string>
+    <string name="game_spoofing_title">Spoofing de jogos</string>
+    <string name="game_spoofing_summary">Simular propriedades de dispositivo para jogos específicos</string>
+    <string name="gs_enable">Ativar spoofing de jogos</string>
+    <string name="gs_enable_summary">Simular propriedades de dispositivo para jogos configurados</string>
+    <string name="gs_add_app">Adicionar jogo</string>
+    <string name="gs_add_app_summary">Selecione um app e um perfil de dispositivo para simular</string>
+    <string name="gs_reload">Recarregar</string>
+    <string name="gs_reload_summary">Recarregar configuração do disco</string>
+    <string name="gs_configured_apps">Jogos configurados</string>
+    <string name="gs_no_apps">Nenhum jogo configurado</string>
+    <string name="gs_no_apps_summary">Toque em \"Adicionar jogo\" para começar</string>
+    <string name="gs_select_app">Selecionar app</string>
+    <string name="gs_select_profile">Selecionar perfil de dispositivo</string>
+    <string name="gs_edit_props">Editar propriedades</string>
+    <string name="gs_change_profile">Alterar perfil de dispositivo</string>
+    <string name="gs_remove">Remover</string>
+    <string name="gs_remove_title">Remover jogo?</string>
+    <string name="gs_remove_message">Remover %s do spoofing de jogos?</string>
+    <string name="gs_edit_app">Editar %s</string>
+    <string name="gs_key">Chave</string>
+    <string name="gs_value">Valor</string>
+    <string name="gs_save">Salvar</string>
+    <string name="gs_config_saved">Configuração salva</string>
+    <string name="gs_loading_apps">Carregando apps\u2026</string>
+    <string name="gs_failed">Falha: %s</string>
+    <string name="spoofing_category_summary">Play Integrity, TrickyStore e spoofing de jogos</string>
 
 </resources>

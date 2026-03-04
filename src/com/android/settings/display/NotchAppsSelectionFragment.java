@@ -107,11 +107,13 @@ public class NotchAppsSelectionFragment extends SettingsPreferenceFragment {
         menu.removeItem(R.id.delete_all_app_clones);
 
         final MenuItem turnOnAllApps =
-                menu.add(Menu.NONE, MENU_TURN_ON_ALL_APPS, Menu.NONE, "Turn on for all apps");
+                menu.add(Menu.NONE, MENU_TURN_ON_ALL_APPS, Menu.NONE,
+                        R.string.menu_turn_on_all_apps);
         turnOnAllApps.setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
 
         final MenuItem turnOffAllApps =
-                menu.add(Menu.NONE, MENU_TURN_OFF_ALL_APPS, Menu.NONE, "Turn off for all apps");
+                menu.add(Menu.NONE, MENU_TURN_OFF_ALL_APPS, Menu.NONE,
+                        R.string.menu_turn_off_all_apps);
         turnOffAllApps.setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
 
         final MenuItem searchMenu = menu.findItem(R.id.search_app_list_menu);

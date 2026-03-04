@@ -307,6 +307,10 @@
     <string name="use_gpu_for_screen_composition_title">Use GPU for screen composition</string>
     <string name="use_gpu_for_screen_composition_summary">Select apps that should disable HW overlays while in use</string>
 
+    <!-- Shared app selection menu -->
+    <string name="menu_turn_on_all_apps">Turn on for all apps</string>
+    <string name="menu_turn_off_all_apps">Turn off for all apps</string>
+
     <!-- Hide screen capture & Ignore secure window status -->
     <string name="screen_capture_controls_title">Screen capture controls</string>
     <string name="screen_capture_controls_summary">Manage how screenshots work. You can hide capture status and allow screenshots in protected apps. In some cases, this may lead to privacy leaks.</string>

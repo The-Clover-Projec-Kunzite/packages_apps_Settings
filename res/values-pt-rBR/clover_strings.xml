@@ -284,21 +284,32 @@
     <string name="use_gpu_for_screen_composition_title">Usar GPU para composição da tela</string>
     <string name="use_gpu_for_screen_composition_summary">Selecione os apps que devem desativar as sobreposições de hardware durante o uso</string>
 
+    <!-- Menu de seleção de aplicativos compartilhados -->
+    <string name="menu_turn_on_all_apps">Ativar para todos os apps</string>
+    <string name="menu_turn_off_all_apps">Desativar para todos os apps</string>
+
     <!-- Ocultar captura de tela e ignorar status de janela segura -->
     <string name="screen_capture_controls_title">Controle de captura de tela</string>
     <string name="screen_capture_controls_summary">Gerencie como as capturas de tela funcionam. Você pode ocultar o status de captura e permitir capturas em apps protegidos. Em alguns casos, isso pode causar vazamentos de privacidade.</string>
-
-    <!-- Modo bolso -->
-    <string name="proximity_wake_title">Evitar ativação acidental</string>
-    <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
-
+    
+    <!-- Limite AOD-->
     <string name="clover_aod_timeout_title">Tempo limite do AOD</string>
-    <string name="clover_aod_timeout_purpose">Escolha por quanto tempo a Tela sempre ativa permanece ligada após o bloqueio do telefone.</string>
+    <string name="clover_aod_timeout_purpose">Escolha por quanto tempo a Tela sempre ativa permanece ligada após o celular entrar em suspensão.</string>
     <string name="clover_aod_timeout_never">Nunca</string>
     <string name="clover_aod_timeout_10_seconds">10 segundos</string>
     <string name="clover_aod_timeout_30_seconds">30 segundos</string>
     <string name="clover_aod_timeout_1_minute">1 minuto</string>
     <string name="clover_aod_timeout_2_minutes">2 minutos</string>
     <string name="clover_aod_timeout_5_minutes">5 minutos</string>
+    
+    <!-- Painel de volume-->
+    <string name="clover_volume_panel_position_title">Posição do painel de volume</string>
+    <string name="clover_volume_panel_position_default">Padrão do dispositivo</string>
+    <string name="clover_volume_panel_position_left">Esquerda</string>
+    <string name="clover_volume_panel_position_right">Direita</string>
+
+    <!-- Modo bolso -->
+    <string name="proximity_wake_title">Evitar ativação acidental</string>
+    <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
 
 </resources>

@@ -176,7 +176,13 @@
             android:icon="@drawable/ic_steppers">
             <intent android:action="com.android.settings.action.STATUS_BAR_TUNER" />
         </Preference>
-
+        
+        <Preference
+            android:key="spoofing_settings"
+            android:title="@string/spoofing_title"
+            android:summary="@string/spoofing_summary"
+            android:icon="@drawable/ic_settings_spoofing"
+            android:fragment="com.android.settings.system.spoof.SpoofingSettings" />
     </PreferenceCategory>
 
     <PreferenceCategory

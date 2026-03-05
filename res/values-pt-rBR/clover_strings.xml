@@ -312,4 +312,91 @@
     <string name="proximity_wake_title">Evitar ativação acidental</string>
     <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
 
+    <!-- Spoofing -->
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoofing_summary">Play Integrity, identidade do dispositivo e substituições por app</string>
+    <string name="spoofing_integrity_category">Integridade</string>
+    <string name="spoofing_identity_category">Identidade do dispositivo</string>
+    <string name="spoofing_app_specific_category">Substituições por app</string>
+    <string name="tricky_store_title">Atestação</string>
+    <string name="tricky_store_summary">Keybox e apps-alvo para atestação</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Fingerprint e campos de build fornecidos ao DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Propriedades de Pixel</string>
+    <string name="spoofing_pixel_props_summary">Faz apps selecionados se passarem por um Pixel</string>
+    <string name="spoofing_photos_title">Google Fotos</string>
+    <string name="spoofing_photos_summary">Faz o Google Fotos se passar por um Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Restaurar padrões</string>
+    <string name="spoofing_reset_defaults_dialog_title">Restaurar configurações de spoofing?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Isso apaga a configuração do Play Integrity e a substituição do patch de segurança, e restaura a lista padrão de alvos. A keybox e as chaves de ativação são mantidas.</string>
+    <string name="spoofing_reset_defaults_confirm">Restaurar</string>
+    <string name="spoofing_reset_defaults_done">Configurações de spoofing restauradas</string>
+    <string name="pif_no_config">Nenhuma configuração</string>
+    <string name="pif_active_model">Ativo: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Buscar fingerprint de Pixel</string>
+    <string name="pif_import">Importar configuração</string>
+    <string name="pif_delete">Excluir configuração</string>
+    <string name="pif_delete_title">Excluir configuração?</string>
+    <string name="pif_delete_message">O fingerprint salvo será removido.</string>
+    <string name="pif_imported">Configuração importada</string>
+    <string name="pif_fetched_model">Fingerprint obtido para <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Limpar dados da Play Store?</string>
+    <string name="pif_wipe_playstore_message">Aplicar este fingerprint funciona melhor com uma sessão nova da Play Store. Limpar os dados do app Play Store agora? Isso encerra sua sessão e apaga o cache local e a fila de downloads.</string>
+    <string name="pif_wipe_confirm">Limpar dados</string>
+    <string name="pif_failed">Falha: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Formato de fingerprint inválido</string>
+    <string name="pif_no_devices">Nenhum dispositivo encontrado</string>
+    <string name="pif_select_device">Selecionar dispositivo</string>
+    <string name="pif_recommended">Recomendado</string>
+    <string name="pif_advanced">Spoofing avançado</string>
+    <string name="pif_spoof_build_title">Falsificar campos de build</string>
+    <string name="pif_spoof_build_summary">Apresenta ao DroidGuard os campos Build do fingerprint</string>
+    <string name="pif_spoof_props_title">Falsificar propriedades do sistema</string>
+    <string name="pif_spoof_props_summary">Apresenta ao DroidGuard o id de build, o patch e a identidade do produto do fingerprint</string>
+    <string name="pif_spoof_provider_title">Falsificar provedor do keystore</string>
+    <string name="pif_spoof_provider_summary">Faz falhar as solicitações de cadeia de certificados do DroidGuard. Deixe desativado quando uma keybox estiver em uso</string>
+    <string name="pif_spoof_signature_title">Falsificar assinatura da ROM</string>
+    <string name="pif_spoof_signature_summary">Assinatura experimental apresentada ao DroidGuard</string>
+    <string name="pif_vending_finger_title">Fingerprint da Play Store</string>
+    <string name="pif_vending_finger_summary">Apresenta o fingerprint também à Play Store. Deixe desativado, a menos que precise</string>
+    <string name="pif_vending_finger_custom">Fingerprint personalizado da Play Store: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Falsificar SDK da Play Store</string>
+    <string name="pif_vending_sdk_summary">Apresenta o SDK 32 à Play Store. Nunca é elevado acima do SDK real. Deixe desativado, a menos que esteja testando</string>
+    <string name="pif_fields">Campos do fingerprint</string>
+    <string name="pif_edit_value">Editar <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">O valor não pode estar vazio</string>
+    <string name="pif_value_integer">Deve ser um número inteiro</string>
+    <string name="ts_no_keybox">Nenhuma keybox instalada</string>
+    <string name="ts_keybox_installed">Keybox instalada</string>
+    <string name="ts_keybox_user">Keybox importada por você</string>
+    <string name="ts_import_keybox">Importar keybox</string>
+    <string name="ts_delete_keybox">Excluir keybox</string>
+    <string name="ts_delete_keybox_title">Excluir keybox?</string>
+    <string name="ts_delete_keybox_message">A keybox instalada será removida.</string>
+    <string name="ts_keybox_imported">Keybox importada</string>
+    <string name="ts_wipe_playstore_message">A Play Store guarda em cache os veredictos de integridade. Limpar os dados dela agora para que a nova keybox tenha efeito? Isso encerra sua sessão e apaga o cache local e a fila de downloads.</string>
+    <string name="ts_keybox_deleted">Keybox excluída</string>
+    <string name="ts_targets">Apps-alvo</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> apps</string>
+    <string name="ts_import_targets">Importar lista de alvos</string>
+    <string name="ts_targets_imported">Lista de alvos importada</string>
+    <string name="ts_patch">Substituição do patch de segurança</string>
+    <string name="ts_patch_summary_unset">Não definido. A atestação usa o patch do dispositivo</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (mais de um ano)</string>
+    <string name="ts_patch_custom">Patch por pacote</string>
+    <string name="ts_patch_invalid">Use AAAA-MM-DD, um modelo AAAA-MM-05 ou blocos por pacote</string>
+    <string name="ts_failed">Falha: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Modo do alvo</string>
+    <string name="ts_mode_off">Fora do alvo</string>
+    <string name="ts_mode_auto">Automático</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Geração de certificado</string>
+    <string name="ts_mode_skip">Ignorar</string>
+    <string name="pp_enable">Falsificar propriedades de Pixel</string>
+    <string name="pp_model">Fazer passar por</string>
+    <string name="pp_targets">Apps-alvo</string>
+    <string name="spoof_show_system">Mostrar apps do sistema</string>
+    <string name="spoof_filter">Filtrar</string>
+    <string name="spoof_no_apps">Nenhum app correspondente</string>
+
 </resources>

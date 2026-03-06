@@ -51,7 +51,13 @@ public class GpuCompositionAppsPreferenceController extends BasePreferenceContro
             }
         }
 
-        preference.setSummary(mContext.getResources().getQuantityString(
-                R.plurals.gpu_composition_apps_summary, count, count));
+        // The "zero" plural form is never used in English or Portuguese, so the
+        // empty state is handled with its own string.
+        if (count == 0) {
+            preference.setSummary(R.string.gpu_composition_apps_none);
+        } else {
+            preference.setSummary(mContext.getResources().getQuantityString(
+                    R.plurals.gpu_composition_apps_summary, count, count));
+        }
     }
 }

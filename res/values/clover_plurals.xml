@@ -29,9 +29,8 @@
 
     <!-- Per-app GPU composition -->
     <plurals name="gpu_composition_apps_summary">
-        <item quantity="zero">No apps selected</item>
-        <item quantity="one">%d app selected</item>
-        <item quantity="other">%d apps selected</item>
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> app selected</item>
+        <item quantity="other"><xliff:g id="count" example="5">%d</xliff:g> apps selected</item>
     </plurals>
 
 </resources>

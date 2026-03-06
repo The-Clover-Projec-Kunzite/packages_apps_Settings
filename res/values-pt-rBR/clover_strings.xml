@@ -279,6 +279,7 @@
     <!-- Configurações de apps com notch -->
     <string name="app_display_cutout_title">Apps em tela cheia</string>
     <string name="app_display_cutout_summary">Escolha quais apps podem se estender até a área do notch</string>
+    <string name="notch_apps_none">Nenhum app selecionado</string>
 
     <!-- Composição por GPU por app -->
     <string name="use_gpu_for_screen_composition_title">Usar GPU para composição da tela</string>
@@ -287,6 +288,7 @@
     <!-- Menu de seleção de aplicativos compartilhados -->
     <string name="menu_turn_on_all_apps">Ativar para todos os apps</string>
     <string name="menu_turn_off_all_apps">Desativar para todos os apps</string>
+    <string name="gpu_composition_apps_none">Nenhum app selecionado</string>
 
     <!-- Ocultar captura de tela e ignorar status de janela segura -->
     <string name="screen_capture_controls_title">Controle de captura de tela</string>

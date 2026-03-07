@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/play_store_detach_title">
+
+    <PreferenceCategory
+        android:key="play_store_detach_apps_category"/>
+
+</PreferenceScreen>

@@ -422,4 +422,8 @@
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
 
+    <!-- Play Store detach -->
+    <string name="play_store_detach_title">Hide apps from Play Store</string>
+    <string name="play_store_detach_summary">Prevent the Play Store from seeing and updating selected apps</string>
+
 </resources>

@@ -256,4 +256,11 @@
         android:summary="@string/screen_capture_controls_summary"
         android:defaultValue="false"/>
 
+    <Preference
+        android:order="96"
+        android:key="play_store_detach"
+        android:title="@string/play_store_detach_title"
+        android:summary="@string/play_store_detach_summary"
+        android:fragment="com.android.settings.clover.playstoredetach.PlayStoreDetachSettings" />
+
 </PreferenceScreen>

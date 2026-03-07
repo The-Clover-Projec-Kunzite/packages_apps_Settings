@@ -339,7 +339,7 @@
     <string name="spoofing_integrity_category">Integrity</string>
     <string name="spoofing_identity_category">Device identity</string>
     <string name="spoofing_app_specific_category">App-specific overrides</string>
-    <string name="tricky_store_title">Attestation</string>
+    <string name="tricky_store_title">TrickStore</string>
     <string name="tricky_store_summary">Keybox and target apps for attestation</string>
     <string name="play_integrity_fix_title">Play Integrity Fix</string>
     <string name="play_integrity_fix_summary">Fingerprint and build fields served to DroidGuard</string>

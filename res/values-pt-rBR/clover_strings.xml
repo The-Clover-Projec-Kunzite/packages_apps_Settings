@@ -320,7 +320,7 @@
     <string name="spoofing_integrity_category">Integridade</string>
     <string name="spoofing_identity_category">Identidade do dispositivo</string>
     <string name="spoofing_app_specific_category">Substituições por app</string>
-    <string name="tricky_store_title">Atestação</string>
+    <string name="tricky_store_title">TrickStore</string>
     <string name="tricky_store_summary">Keybox e apps-alvo para atestação</string>
     <string name="play_integrity_fix_title">Play Integrity Fix</string>
     <string name="play_integrity_fix_summary">Fingerprint e campos de build fornecidos ao DroidGuard</string>
@@ -329,10 +329,10 @@
     <string name="spoofing_photos_title">Google Fotos</string>
     <string name="spoofing_photos_summary">Faz o Google Fotos se passar por um Pixel XL</string>
     <string name="spoofing_reset_defaults_title">Restaurar padrões</string>
-    <string name="spoofing_reset_defaults_dialog_title">Restaurar configurações de spoofing?</string>
+    <string name="spoofing_reset_defaults_dialog_title">Restaurar configurações de falsificação?</string>
     <string name="spoofing_reset_defaults_dialog_message">Isso apaga a configuração do Play Integrity e a substituição do patch de segurança, e restaura a lista padrão de alvos. A keybox e as chaves de ativação são mantidas.</string>
     <string name="spoofing_reset_defaults_confirm">Restaurar</string>
-    <string name="spoofing_reset_defaults_done">Configurações de spoofing restauradas</string>
+    <string name="spoofing_reset_defaults_done">Configurações de falsificação restauradas</string>
     <string name="pif_no_config">Nenhuma configuração</string>
     <string name="pif_active_model">Ativo: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
     <string name="pif_fetch">Buscar fingerprint de Pixel</string>
@@ -350,11 +350,11 @@
     <string name="pif_no_devices">Nenhum dispositivo encontrado</string>
     <string name="pif_select_device">Selecionar dispositivo</string>
     <string name="pif_recommended">Recomendado</string>
-    <string name="pif_advanced">Spoofing avançado</string>
+    <string name="pif_advanced">Falsificação avançada</string>
     <string name="pif_spoof_build_title">Falsificar campos de build</string>
     <string name="pif_spoof_build_summary">Apresenta ao DroidGuard os campos Build do fingerprint</string>
     <string name="pif_spoof_props_title">Falsificar propriedades do sistema</string>
-    <string name="pif_spoof_props_summary">Apresenta ao DroidGuard o id de build, o patch e a identidade do produto do fingerprint</string>
+    <string name="pif_spoof_props_summary">Apresenta ao DroidGuard o ID de build, o patch e a identidade do produto do fingerprint</string>
     <string name="pif_spoof_provider_title">Falsificar provedor do keystore</string>
     <string name="pif_spoof_provider_summary">Faz falhar as solicitações de cadeia de certificados do DroidGuard. Deixe desativado quando uma keybox estiver em uso</string>
     <string name="pif_spoof_signature_title">Falsificar assinatura da ROM</string>
@@ -389,7 +389,7 @@
     <string name="ts_patch_invalid">Use AAAA-MM-DD, um modelo AAAA-MM-05 ou blocos por pacote</string>
     <string name="ts_failed">Falha: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
     <string name="ts_choose_mode">Modo do alvo</string>
-    <string name="ts_mode_off">Fora do alvo</string>
+    <string name="ts_mode_off">Desativado</string>
     <string name="ts_mode_auto">Automático</string>
     <string name="ts_mode_leaf">Leaf hack</string>
     <string name="ts_mode_cert">Geração de certificado</string>
@@ -399,5 +399,9 @@
     <string name="pp_targets">Apps-alvo</string>
     <string name="spoof_filter">Filtrar</string>
     <string name="spoof_no_apps">Nenhum app correspondente</string>
+
+    <!-- Ocultar apps da Play Store -->
+    <string name="play_store_detach_title">Ocultar apps da Play Store</string>
+    <string name="play_store_detach_summary">Impedir que a Play Store detecte e atualize os apps selecionados</string>
 
 </resources>

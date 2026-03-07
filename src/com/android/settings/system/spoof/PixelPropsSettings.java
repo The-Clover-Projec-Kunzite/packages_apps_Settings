@@ -22,6 +22,7 @@ import android.os.Bundle;
 import android.provider.Settings;
 
 import androidx.preference.ListPreference;
+import androidx.preference.Preference;
 import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.internal.util.custom.PixelDeviceRepository;
@@ -98,10 +99,20 @@ public class PixelPropsSettings extends DashboardFragment {
     @Override
     public void onResume() {
         super.onResume();
+        ContentResolver cr = requireContext().getContentResolver();
         SwitchPreferenceCompat enabled = findPreference("pi_pp_spoof_switch");
         if (enabled != null) {
-            enabled.setChecked(SpoofStore.getInt(requireContext().getContentResolver(), false,
+            enabled.setChecked(SpoofStore.getInt(cr, false,
                     Settings.Secure.PI_PP_SPOOF, 1) != 0);
+        }
+        Preference targets = findPreference("pi_pp_targets");
+        if (targets != null) {
+            List<String> stored = SpoofStore.readCsv(
+                    SpoofStore.getString(cr, SpoofStore.PP_TARGETS));
+            int count = stored.isEmpty()
+                    ? PixelDeviceRepository.DEFAULT_PP_TARGETS.size()
+                    : stored.size();
+            targets.setSummary(getString(R.string.spoof_target_count, count));
         }
     }
 

@@ -418,7 +418,6 @@
     <string name="pp_enable">Spoof Pixel props</string>
     <string name="pp_model">Spoof as</string>
     <string name="pp_targets">Target apps</string>
-    <string name="spoof_show_system">Show system apps</string>
     <string name="spoof_filter">Filter</string>
     <string name="spoof_no_apps">No matching apps</string>
 

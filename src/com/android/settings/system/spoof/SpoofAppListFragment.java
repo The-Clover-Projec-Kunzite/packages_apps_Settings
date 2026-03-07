@@ -20,16 +20,21 @@ import android.app.settings.SettingsEnums;
 import android.content.ContentResolver;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
+import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.security.trickystore.TrickyStoreService;
+import android.view.Menu;
+import android.view.MenuInflater;
+import android.view.MenuItem;
+import android.widget.SearchView;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AlertDialog;
-import androidx.preference.CheckBoxPreference;
-import androidx.preference.EditTextPreference;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.internal.util.custom.PixelDeviceRepository;
 import com.android.settings.R;
@@ -60,6 +65,11 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
     };
     private static final String[] TRICKY_MODES = {"", "?", "!", "-"};
 
+    private static final int MENU_SEARCH = 1;
+    private static final int MENU_ENABLE_ALL = 2;
+    private static final int MENU_DISABLE_ALL = 3;
+    private static final int MENU_SHOW_SYSTEM = 4;
+
     protected abstract Mode mode();
 
     protected abstract int titleRes();
@@ -76,6 +86,7 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
         final boolean system;
         boolean selected;
         String extra;
+        Drawable icon;
 
         Row(String pkg, String label, boolean system, boolean selected, String extra) {
             this.pkg = pkg;
@@ -92,39 +103,102 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
     }
 
     @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setHasOptionsMenu(true);
+    }
+
+    @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
         PreferenceScreen screen = getPreferenceManager().createPreferenceScreen(requireContext());
         setPreferenceScreen(screen);
         onBuildHeader(screen);
 
-        androidx.preference.SwitchPreferenceCompat showSystem =
-                new androidx.preference.SwitchPreferenceCompat(requireContext());
-        showSystem.setKey("spoof_show_system");
-        showSystem.setTitle(R.string.spoof_show_system);
-        showSystem.setPersistent(false);
-        showSystem.setOnPreferenceChangeListener((p, value) -> {
-            mShowSystem = Boolean.TRUE.equals(value);
-            fill();
-            return true;
-        });
-        screen.addPreference(showSystem);
-
-        EditTextPreference filter = new EditTextPreference(requireContext());
-        filter.setKey("spoof_filter");
-        filter.setTitle(R.string.spoof_filter);
-        filter.setPersistent(false);
-        filter.setOnPreferenceChangeListener((p, value) -> {
-            mQuery = value == null ? "" : String.valueOf(value).trim();
-            filter.setSummary(mQuery);
-            fill();
-            return true;
-        });
-        screen.addPreference(filter);
-
         mApps = new PreferenceCategory(requireContext());
         mApps.setKey("spoof_apps");
         mApps.setTitle(titleRes());
         screen.addPreference(mApps);
+    }
+
+    @Override
+    public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
+        super.onCreateOptionsMenu(menu, inflater);
+
+        // Magnifier (search)
+        SearchView searchView = new SearchView(requireContext());
+        searchView.setMaxWidth(Integer.MAX_VALUE);
+        searchView.setQueryHint(getString(R.string.spoof_filter));
+        // SearchView prepends a small magnifier to the hint. Set the plain hint
+        // on the inner text field so only the text shows, like other Settings pages.
+        int srcTextId = searchView.getContext().getResources()
+                .getIdentifier("search_src_text", "id", "android");
+        TextView srcText = searchView.findViewById(srcTextId);
+        if (srcText != null) srcText.setHint(searchView.getQueryHint());
+        searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
+            @Override
+            public boolean onQueryTextSubmit(String query) {
+                return true;
+            }
+
+            @Override
+            public boolean onQueryTextChange(String newText) {
+                mQuery = newText == null ? "" : newText.trim();
+                fill();
+                return true;
+            }
+        });
+
+        MenuItem search = menu.add(Menu.NONE, MENU_SEARCH, 0, R.string.spoof_filter);
+        search.setIcon(R.drawable.ic_find_in_page_24px);
+        search.setActionView(searchView);
+        search.setShowAsAction(MenuItem.SHOW_AS_ACTION_IF_ROOM
+                | MenuItem.SHOW_AS_ACTION_COLLAPSE_ACTION_VIEW);
+        search.setOnActionExpandListener(new MenuItem.OnActionExpandListener() {
+            @Override
+            public boolean onMenuItemActionExpand(MenuItem item) {
+                return true;
+            }
+
+            @Override
+            public boolean onMenuItemActionCollapse(MenuItem item) {
+                mQuery = "";
+                fill();
+                return true;
+            }
+        });
+
+        // Three-dot overflow menu
+        menu.add(Menu.NONE, MENU_ENABLE_ALL, 1, R.string.menu_turn_on_all_apps)
+                .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+        menu.add(Menu.NONE, MENU_DISABLE_ALL, 2, R.string.menu_turn_off_all_apps)
+                .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+
+        // Plain text item whose label flips between "Show system" and "Hide system"
+        menu.add(Menu.NONE, MENU_SHOW_SYSTEM, 3, showSystemTitle())
+                .setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        switch (item.getItemId()) {
+            case MENU_SHOW_SYSTEM:
+                mShowSystem = !mShowSystem;
+                item.setTitle(showSystemTitle());
+                fill();
+                return true;
+            case MENU_ENABLE_ALL:
+                setAllVisible(true);
+                return true;
+            case MENU_DISABLE_ALL:
+                setAllVisible(false);
+                return true;
+            default:
+                return super.onOptionsItemSelected(item);
+        }
+    }
+
+    private int showSystemTitle() {
+        return mShowSystem ? R.string.menu_hide_system : R.string.menu_show_system;
     }
 
     protected void onBuildHeader(PreferenceScreen screen) {}
@@ -205,8 +279,10 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
             } catch (RuntimeException e) {
                 label = info.packageName;
             }
-            rows.add(new Row(info.packageName, label, isSystem, isSelected,
-                    extras.getOrDefault(info.packageName, "")));
+            Row row = new Row(info.packageName, label, isSystem, isSelected,
+                    extras.getOrDefault(info.packageName, ""));
+            row.icon = info.loadIcon(pm);
+            rows.add(row);
         }
         rows.sort((a, b) -> {
             if (a.selected != b.selected) return a.selected ? -1 : 1;
@@ -222,18 +298,37 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
         return false;
     }
 
+    private boolean isVisible(Row row, String query) {
+        if (!row.selected && row.system && !mShowSystem) return false;
+        if (query.isEmpty()) return true;
+        return row.label.toLowerCase(Locale.US).contains(query)
+                || row.pkg.toLowerCase(Locale.US).contains(query);
+    }
+
+    private void setAllVisible(boolean enable) {
+        String query = mQuery.toLowerCase(Locale.US);
+        List<String> changed = new ArrayList<>();
+        for (Row row : mRows) {
+            if (row.system || !isVisible(row, query) || row.selected == enable) continue;
+            row.selected = enable;
+            if (mode() == Mode.TRICKY) row.extra = "";
+            changed.add(row.pkg);
+        }
+        if (changed.isEmpty()) return;
+        save();
+        for (String pkg : changed) {
+            SpoofStore.stopPackages(requireContext(), pkg);
+        }
+        fill();
+    }
+
     private void fill() {
         if (mApps == null) return;
         mApps.removeAll();
         String query = mQuery.toLowerCase(Locale.US);
         boolean any = false;
         for (Row row : mRows) {
-            if (!row.selected && row.system && !mShowSystem) continue;
-            if (!query.isEmpty()
-                    && !row.label.toLowerCase(Locale.US).contains(query)
-                    && !row.pkg.toLowerCase(Locale.US).contains(query)) {
-                continue;
-            }
+            if (!isVisible(row, query)) continue;
             any = true;
             mApps.addPreference(rowPreference(row));
         }
@@ -248,10 +343,11 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
 
     private Preference rowPreference(Row row) {
         if (mode() == Mode.PIXEL) {
-            CheckBoxPreference pref = new CheckBoxPreference(requireContext());
+            SwitchPreferenceCompat pref = new SwitchPreferenceCompat(requireContext());
             pref.setKey("pkg:" + row.pkg);
             pref.setTitle(row.label);
-            pref.setSummary(row.pkg);
+            pref.setIcon(row.icon);
+            pref.setIconSpaceReserved(true);
             pref.setPersistent(false);
             pref.setChecked(row.selected);
             pref.setOnPreferenceChangeListener((p, value) -> {
@@ -265,6 +361,8 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
         Preference pref = new Preference(requireContext());
         pref.setKey("pkg:" + row.pkg);
         pref.setTitle(row.label);
+        pref.setIcon(row.icon);
+        pref.setIconSpaceReserved(true);
         pref.setSummary(summaryFor(row));
         pref.setPersistent(false);
         pref.setOnPreferenceClickListener(p -> {

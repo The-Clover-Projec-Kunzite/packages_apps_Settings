@@ -397,7 +397,6 @@
     <string name="pp_enable">Falsificar propriedades de Pixel</string>
     <string name="pp_model">Fazer passar por</string>
     <string name="pp_targets">Apps-alvo</string>
-    <string name="spoof_show_system">Mostrar apps do sistema</string>
     <string name="spoof_filter">Filtrar</string>
     <string name="spoof_no_apps">Nenhum app correspondente</string>
 

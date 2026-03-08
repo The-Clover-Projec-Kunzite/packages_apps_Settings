@@ -116,7 +116,6 @@ public abstract class SpoofAppListFragment extends SettingsPreferenceFragment {
 
         mApps = new PreferenceCategory(requireContext());
         mApps.setKey("spoof_apps");
-        mApps.setTitle(titleRes());
         screen.addPreference(mApps);
     }
 

@@ -18,6 +18,7 @@ package com.android.settings.system.spoof;
 
 import android.app.settings.SettingsEnums;
 import android.content.ContentResolver;
+import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -142,7 +143,18 @@ public class TrickyStoreSettings extends DashboardFragment {
         if (targets != null) {
             String list = SpoofStore.getString(cr, Settings.Secure.SPOOF_TRICKYSTORE_TARGET);
             if (list == null) list = TrickyStoreService.DEFAULT_TARGET_LIST;
-            int count = SpoofStore.readTargetMap(list).size();
+            // Count only installed packages (and skip the ones the picker hides)
+            // so the number matches the apps shown as enabled in the picker.
+            PackageManager pm = requireContext().getPackageManager();
+            int count = 0;
+            for (String pkg : SpoofStore.readTargetMap(list).keySet()) {
+                if (TrickyStoreService.XPOSED_PACKAGES.contains(pkg)) continue;
+                try {
+                    pm.getApplicationInfo(pkg, 0);
+                    count++;
+                } catch (PackageManager.NameNotFoundException ignored) {
+                }
+            }
             targets.setSummary(getString(R.string.spoof_target_count, count));
         }
     }

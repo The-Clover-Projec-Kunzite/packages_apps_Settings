@@ -313,9 +313,9 @@
     <string name="menu_turn_on_all_apps">Turn on for all apps</string>
     <string name="menu_turn_off_all_apps">Turn off for all apps</string>
 
-    <!-- Hide screen capture & Ignore secure window status -->
-    <string name="screen_capture_controls_title">Screen capture controls</string>
-    <string name="screen_capture_controls_summary">Manage how screenshots work. You can hide capture status and allow screenshots in protected apps. In some cases, this may lead to privacy leaks.</string>
+    <!-- Hide screen capture status -->
+    <string name="screen_capture_controls_title">Hide screen capture status</string>
+    <string name="screen_capture_controls_summary">Hide screen capture/record status from apps and allow capturing protected content. Useful but may risk privacy.</string>
 
     <string name="clover_aod_timeout_title">AOD timeout</string>
     <string name="clover_aod_timeout_purpose">Choose how long Always-on display stays on after the phone goes to sleep.</string>

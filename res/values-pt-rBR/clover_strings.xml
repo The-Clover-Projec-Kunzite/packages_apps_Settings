@@ -402,6 +402,5 @@
 
     <!-- Ocultar apps da Play Store -->
     <string name="play_store_detach_title">Ocultar apps da Play Store</string>
-    <string name="play_store_detach_summary">Impedir que a Play Store detecte e atualize os apps selecionados</string>
 
 </resources>

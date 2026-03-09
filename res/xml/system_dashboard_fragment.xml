@@ -184,6 +184,12 @@
         android:title="@string/advanced_apps"
         android:order="-350"
         settings:controller="com.android.settings.widget.SystemAdvancedCategoryController">
+    
+        <Preference
+            android:key="play_store_detach"
+            android:title="@string/play_store_detach_title"
+            android:icon="@drawable/ic_play_store_detach"
+            android:fragment="com.android.settings.clover.playstoredetach.PlayStoreDetachSettings" />
 
         <com.android.settings.spa.preference.ComposePreference
             android:key="developer_options"

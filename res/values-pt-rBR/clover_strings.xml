@@ -290,9 +290,9 @@
     <string name="menu_turn_off_all_apps">Desativar para todos os apps</string>
     <string name="gpu_composition_apps_none">Nenhum app selecionado</string>
 
-    <!-- Ocultar captura de tela e ignorar status de janela segura -->
-    <string name="screen_capture_controls_title">Controle de captura de tela</string>
-    <string name="screen_capture_controls_summary">Gerencie como as capturas de tela funcionam. Você pode ocultar o status de captura e permitir capturas em apps protegidos. Em alguns casos, isso pode causar vazamentos de privacidade.</string>
+    <!-- Ocultar status de captura de tela -->
+    <string name="screen_capture_controls_title">Ocultar status de captura de tela</string>
+    <string name="screen_capture_controls_summary">Oculta o status de captura/gravação de tela dos aplicativos e permite capturar conteúdo protegido. Útil, mas pode comprometer a privacidade.</string>
     
     <!-- Limite AOD-->
     <string name="clover_aod_timeout_title">Tempo limite do AOD</string>

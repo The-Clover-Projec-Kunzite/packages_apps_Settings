@@ -115,16 +115,7 @@ public class TrickyStoreSettings extends DashboardFragment {
         String stored = SpoofStore.getString(cr, Settings.Secure.SPOOF_TRICKYSTORE_KEYBOX);
         boolean present = stored != null && !stored.isEmpty();
         if (status != null) {
-            if (!present) {
-                status.setSummary(R.string.ts_no_keybox);
-            } else {
-                String base = SpoofStore.SOURCE_USER.equals(
-                        SpoofStore.getString(cr, SpoofStore.KEYBOX_SOURCE))
-                        ? getString(R.string.ts_keybox_user)
-                        : getString(R.string.ts_keybox_installed);
-                String expiry = keyboxExpirySummary();
-                status.setSummary(expiry.isEmpty() ? base : base + " " + expiry);
-            }
+            status.setSummary(keyboxStatusSummary(present));
         }
         Preference delete = findPreference("ts_delete_keybox");
         if (delete != null) delete.setEnabled(present);
@@ -164,23 +155,35 @@ public class TrickyStoreSettings extends DashboardFragment {
     }
 
     /**
-     * Returns a short parenthesized string with the keybox's remaining validity
-     * (e.g. "(expires in 12 days)"), or an empty string if no keybox is loaded
-     * or its validity can't be determined.
+     * Returns the keybox status line: "no keybox", "valid (expires in N days)",
+     * "invalid (expired)", or "unknown validity" when a keybox is present but its
+     * notAfter date can't be read.
      */
-    private String keyboxExpirySummary() {
-        KeyBoxManager manager = TrickyStoreService.getInstance().getKeyBoxManager();
-        if (manager == null || !manager.hasKeyboxes()) {
-            return "";
+    private String keyboxStatusSummary(boolean present) {
+        if (!present) {
+            return getString(R.string.ts_no_keybox);
         }
-        Long days = manager.getEarliestDaysUntilExpiry();
+        Long days = keyboxExpiryDays();
         if (days == null) {
-            return getString(R.string.ts_keybox_expiry_unknown);
+            return getString(R.string.ts_keybox_unknown);
         }
         if (days < 0) {
-            return getString(R.string.ts_keybox_expired);
+            return getString(R.string.ts_keybox_invalid);
         }
-        return getString(R.string.ts_keybox_expiry_days, days);
+        return getString(R.string.ts_keybox_valid_days, days);
+    }
+
+    /**
+     * Days remaining until the loaded keybox's issuer certificate chain expires
+     * (the smaller of the EC and RSA keyboxes), or null if no keybox is loaded
+     * or its validity can't be read. Negative once expired.
+     */
+    private Long keyboxExpiryDays() {
+        KeyBoxManager manager = TrickyStoreService.getInstance().getKeyBoxManager();
+        if (manager == null || !manager.hasKeyboxes()) {
+            return null;
+        }
+        return manager.getEarliestDaysUntilExpiry();
     }
 
     private void onKeybox(Uri uri) {

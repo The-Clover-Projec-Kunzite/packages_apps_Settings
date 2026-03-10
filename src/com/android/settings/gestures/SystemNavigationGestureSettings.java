@@ -213,7 +213,7 @@ public class SystemNavigationGestureSettings extends RadioButtonPickerFragment i
             candidates.add(new CandidateInfoExtra(
                     c.getText(R.string.legacy_navigation_title),
                     c.getText(R.string.legacy_navigation_summary),
-                    KEY_SYSTEM_NAV_3BUTTONS, true /* enabled */));
+                    KEY_SYSTEM_NAV_3BUTTONS, false /* disabled */));
         }
 
         return candidates;

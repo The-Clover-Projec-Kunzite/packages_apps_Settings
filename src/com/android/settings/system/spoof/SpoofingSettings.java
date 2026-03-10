@@ -20,6 +20,8 @@ import android.app.settings.SettingsEnums;
 import android.content.ContentResolver;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.security.trickystore.KeyBoxManager;
+import android.security.trickystore.TrickyStoreService;
 
 import androidx.appcompat.app.AlertDialog;
 import androidx.preference.Preference;
@@ -92,15 +94,41 @@ public class SpoofingSettings extends DashboardFragment {
         PrimarySwitchPreference tricky = findPreference("spoof_trickystore_enabled");
         if (tricky != null) {
             String keybox = SpoofStore.getString(cr, Settings.Secure.SPOOF_TRICKYSTORE_KEYBOX);
-            String source = SpoofStore.getString(cr, SpoofStore.KEYBOX_SOURCE);
-            if (keybox == null || keybox.isEmpty()) {
-                tricky.setSummary(R.string.ts_no_keybox);
-            } else if (SpoofStore.SOURCE_USER.equals(source)) {
-                tricky.setSummary(R.string.ts_keybox_user);
-            } else {
-                tricky.setSummary(R.string.ts_keybox_installed);
-            }
+            boolean present = keybox != null && !keybox.isEmpty();
+            tricky.setSummary(keyboxStatusSummary(present));
         }
+    }
+
+    /**
+     * Returns the keybox status line: "no keybox", "valid (expires in N days)",
+     * "invalid (expired)", or "unknown validity" when a keybox is present but its
+     * notAfter date can't be read.
+     */
+    private String keyboxStatusSummary(boolean present) {
+        if (!present) {
+            return getString(R.string.ts_no_keybox);
+        }
+        Long days = keyboxExpiryDays();
+        if (days == null) {
+            return getString(R.string.ts_keybox_unknown);
+        }
+        if (days < 0) {
+            return getString(R.string.ts_keybox_invalid);
+        }
+        return getString(R.string.ts_keybox_valid_days, days);
+    }
+
+    /**
+     * Days remaining until the loaded keybox's issuer certificate chain expires
+     * (the smaller of the EC and RSA keyboxes), or null if no keybox is loaded
+     * or its validity can't be read. Negative once expired.
+     */
+    private Long keyboxExpiryDays() {
+        KeyBoxManager manager = TrickyStoreService.getInstance().getKeyBoxManager();
+        if (manager == null || !manager.hasKeyboxes()) {
+            return null;
+        }
+        return manager.getEarliestDaysUntilExpiry();
     }
 
     private void bindSystemSwitch(ContentResolver cr, String prefKey, String setting) {

@@ -390,10 +390,10 @@
     <string name="pif_value_empty">Value cannot be empty</string>
     <string name="pif_value_integer">Must be an integer</string>
     <string name="ts_no_keybox">No keybox installed</string>
-    <string name="ts_keybox_installed">Keybox installed</string>
-    <string name="ts_keybox_expiry_days">(expires in %1$d days)</string>
-    <string name="ts_keybox_expired">(keybox expired)</string>
-    <string name="ts_keybox_expiry_unknown">(expiry unknown)</string>
+    <string name="ts_keybox_installed">Keybox installed</string>    
+    <string name="ts_keybox_valid_days">Valid (expires in %1$d days)</string>
+    <string name="ts_keybox_invalid">Invalid (expired)</string>
+    <string name="ts_keybox_unknown">Unknown validity</string>
     <string name="ts_import_keybox">Import keybox</string>
     <string name="ts_delete_keybox">Delete keybox</string>
     <string name="ts_delete_keybox_title">Delete keybox?</string>

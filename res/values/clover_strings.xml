@@ -391,7 +391,6 @@
     <string name="pif_value_integer">Must be an integer</string>
     <string name="ts_no_keybox">No keybox installed</string>
     <string name="ts_keybox_installed">Keybox installed</string>
-    <string name="ts_keybox_user">Keybox imported by you</string>
     <string name="ts_keybox_expiry_days">(expires in %1$d days)</string>
     <string name="ts_keybox_expired">(keybox expired)</string>
     <string name="ts_keybox_expiry_unknown">(expiry unknown)</string>

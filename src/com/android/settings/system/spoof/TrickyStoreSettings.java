@@ -22,6 +22,7 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.security.trickystore.KeyBoxManager;
 import android.security.trickystore.TrickyStoreService;
 import android.widget.Toast;
 
@@ -116,10 +117,13 @@ public class TrickyStoreSettings extends DashboardFragment {
         if (status != null) {
             if (!present) {
                 status.setSummary(R.string.ts_no_keybox);
-            } else if (SpoofStore.SOURCE_USER.equals(SpoofStore.getString(cr, SpoofStore.KEYBOX_SOURCE))) {
-                status.setSummary(R.string.ts_keybox_user);
             } else {
-                status.setSummary(R.string.ts_keybox_installed);
+                String base = SpoofStore.SOURCE_USER.equals(
+                        SpoofStore.getString(cr, SpoofStore.KEYBOX_SOURCE))
+                        ? getString(R.string.ts_keybox_user)
+                        : getString(R.string.ts_keybox_installed);
+                String expiry = keyboxExpirySummary();
+                status.setSummary(expiry.isEmpty() ? base : base + " " + expiry);
             }
         }
         Preference delete = findPreference("ts_delete_keybox");
@@ -157,6 +161,26 @@ public class TrickyStoreSettings extends DashboardFragment {
             }
             targets.setSummary(getString(R.string.spoof_target_count, count));
         }
+    }
+
+    /**
+     * Returns a short parenthesized string with the keybox's remaining validity
+     * (e.g. "(expires in 12 days)"), or an empty string if no keybox is loaded
+     * or its validity can't be determined.
+     */
+    private String keyboxExpirySummary() {
+        KeyBoxManager manager = TrickyStoreService.getInstance().getKeyBoxManager();
+        if (manager == null || !manager.hasKeyboxes()) {
+            return "";
+        }
+        Long days = manager.getEarliestDaysUntilExpiry();
+        if (days == null) {
+            return getString(R.string.ts_keybox_expiry_unknown);
+        }
+        if (days < 0) {
+            return getString(R.string.ts_keybox_expired);
+        }
+        return getString(R.string.ts_keybox_expiry_days, days);
     }
 
     private void onKeybox(Uri uri) {

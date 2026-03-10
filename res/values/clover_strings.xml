@@ -392,6 +392,9 @@
     <string name="ts_no_keybox">No keybox installed</string>
     <string name="ts_keybox_installed">Keybox installed</string>
     <string name="ts_keybox_user">Keybox imported by you</string>
+    <string name="ts_keybox_expiry_days">(expires in %1$d days)</string>
+    <string name="ts_keybox_expired">(keybox expired)</string>
+    <string name="ts_keybox_expiry_unknown">(expiry unknown)</string>
     <string name="ts_import_keybox">Import keybox</string>
     <string name="ts_delete_keybox">Delete keybox</string>
     <string name="ts_delete_keybox_title">Delete keybox?</string>

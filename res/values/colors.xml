@@ -328,4 +328,11 @@
     <color name="sc_materialColorSurfaceContainer">@android:color/system_surface_container_light</color>
     <color name="sc_materialColorOutline">@android:color/system_outline_light</color>
     <color name="sc_materialColorOutlineVariant">@android:color/system_outline_variant_light</color>
+
+    <!-- Spoofing status indicator colors -->
+    <color name="spoof_status_green">#4CAF50</color>
+    <color name="spoof_status_yellow">#FFC107</color>
+    <color name="spoof_status_red">#F44336</color>
+    <color name="spoof_status_gray">#9E9E9E</color>
+
 </resources>

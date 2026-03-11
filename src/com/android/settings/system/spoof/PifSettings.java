@@ -16,17 +16,29 @@
 
 package com.android.settings.system.spoof;
 
+import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.ContentResolver;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.drawable.Drawable;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.text.Spannable;
+import android.text.SpannableString;
+import android.text.style.ReplacementSpan;
+import android.util.TypedValue;
 import android.widget.EditText;
 import android.widget.Toast;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
+import androidx.core.content.ContextCompat;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.SwitchPreferenceCompat;
@@ -135,9 +147,12 @@ public class PifSettings extends DashboardFragment {
         Preference status = findPreference("pif_status");
         if (status != null) {
             String model = config.optString("MODEL", "");
-            status.setSummary(model.isEmpty()
-                    ? getString(R.string.pif_no_config)
-                    : getString(R.string.pif_active_model, model));
+            if (model.isEmpty()) {
+                status.setSummary(getString(R.string.pif_no_config));
+            } else {
+                status.setSummary(iconSummaryColorInt(R.drawable.ic_spoof_fingerprint,
+                        resolveSecondaryTextColor(), getString(R.string.pif_active_model, model)));
+            }
         }
         for (int i = 0; i < FLAGS.length; i++) {
             SwitchPreferenceCompat pref = findPreference(FLAGS[i]);
@@ -187,6 +202,38 @@ public class PifSettings extends DashboardFragment {
             });
             fields.addPreference(row);
         }
+    }
+
+    /** Prefixes [text] with [iconRes] tinted to the already-resolved color [colorInt]. */
+    private CharSequence iconSummaryColorInt(int iconRes, int colorInt, String text) {
+        if (!isAdded()) return text;
+        Drawable icon = ContextCompat.getDrawable(requireContext(), iconRes);
+        if (icon == null) return text;
+        icon = icon.mutate();
+        icon.setTint(colorInt);
+
+        float density = getResources().getDisplayMetrics().density;
+        int size = Math.round(density * 14);
+        int gap = Math.round(density * 4);
+        icon.setBounds(0, 0, size, size);
+
+        SpannableString spannable = new SpannableString("\uFFFC" + text);
+        spannable.setSpan(new CenteredImageSpan(icon, gap), 0, 1,
+                Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
+        return spannable;
+    }
+
+    /** Resolves the theme's secondary text color, for neutral/informational icons. */
+    private int resolveSecondaryTextColor() {
+        TypedValue tv = new TypedValue();
+        if (!requireContext().getTheme().resolveAttribute(
+                android.R.attr.textColorSecondary, tv, true)) {
+            return ContextCompat.getColor(requireContext(), android.R.color.secondary_text_dark);
+        }
+        if (tv.resourceId != 0) {
+            return ContextCompat.getColor(requireContext(), tv.resourceId);
+        }
+        return tv.data;
     }
 
     private void writeFlag(String key, boolean on) {
@@ -276,18 +323,18 @@ public class PifSettings extends DashboardFragment {
         mFetching = true;
         Preference fetch = findPreference("pif_fetch");
         if (fetch != null) fetch.setEnabled(false);
-        android.content.Context context = requireContext();
+        Context appContext = requireContext().getApplicationContext();
         new Thread(() -> {
             List<PixelDeviceRepository.PixelProfile> profiles = null;
             Exception error = null;
             try {
-                profiles = PixelDeviceRepository.getProfiles(context, true);
+                profiles = PixelDeviceRepository.getProfiles(appContext, true);
             } catch (Exception e) {
                 error = e;
             }
             List<PixelDeviceRepository.PixelProfile> result = profiles;
             Exception failure = error;
-            android.app.Activity activity = getActivity();
+            Activity activity = getActivity();
             if (activity == null) {
                 mFetching = false;
                 return;
@@ -357,6 +404,49 @@ public class PifSettings extends DashboardFragment {
     private void toast(String message) {
         if (!isAdded()) return;
         Toast.makeText(requireContext(), message, Toast.LENGTH_SHORT).show();
+    }
+
+    private static final class CenteredImageSpan extends ReplacementSpan {
+        private final Drawable mDrawable;
+        private final int mGap;
+
+        CenteredImageSpan(Drawable drawable, int gap) {
+            mDrawable = drawable;
+            mGap = gap;
+        }
+
+        @Override
+        public int getSize(@NonNull Paint paint, CharSequence text,
+                int start, int end, @Nullable Paint.FontMetricsInt fm) {
+            if (fm != null) {
+                Paint.FontMetricsInt pfm = paint.getFontMetricsInt();
+                int iconHeight = mDrawable.getBounds().height();
+                int textHeight = pfm.descent - pfm.ascent;
+                if (iconHeight > textHeight) {
+                    int delta = (iconHeight - textHeight) / 2;
+                    fm.ascent = Math.min(fm.ascent, pfm.ascent - delta);
+                    fm.top = Math.min(fm.top, pfm.top - delta);
+                    fm.descent = Math.max(fm.descent, pfm.descent + delta);
+                    fm.bottom = Math.max(fm.bottom, pfm.bottom + delta);
+                }
+            }
+            return mDrawable.getBounds().width() + mGap;
+        }
+
+        @Override
+        public void draw(@NonNull Canvas canvas, CharSequence text,
+                int start, int end, float x, int top, int y, int bottom,
+                @NonNull Paint paint) {
+            Paint.FontMetricsInt pfm = paint.getFontMetricsInt();
+            int centerY = y + (pfm.ascent + pfm.descent) / 2;
+            int iconHeight = mDrawable.getBounds().height();
+            int drawTop = centerY - iconHeight / 2;
+
+            canvas.save();
+            canvas.translate(x, drawTop);
+            mDrawable.draw(canvas);
+            canvas.restore();
+        }
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =

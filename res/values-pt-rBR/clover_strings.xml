@@ -182,6 +182,12 @@
     <string name="extreme_battery_saver_purpose">Ativa o modo Economia de bateria extrema, que pausa apps e notificações não essenciais</string>
     <string name="low_power_mode_reminder_enabled_purpose">Indica se devem ser recebidos lembretes de notificação quando a bateria estiver fraca</string>
 
+    <!-- Posição da porcentagem da bateria -->
+    <string name="clover_battery_percent_position_title">Posição da porcentagem</string>
+    <string name="clover_battery_percent_position_purpose">Escolha se a porcentagem da bateria será exibida dentro ou ao lado do ícone da bateria na barra de status</string>
+    <string name="clover_battery_percent_position_inside">Dentro do ícone</string>
+    <string name="clover_battery_percent_position_beside">Ao lado do ícone</string>
+
     <!-- Título para impressão digital com tela desligada (UDFPS) [CHAR LIMIT=60]-->
     <string name="ambient_display_screen_off_udfps_title">Desbloqueio por impressão digital com a tela desligada</string>
     <!-- Resumo para impressão digital com tela desligada (UDFPS) [CHAR LIMIT=NONE]-->

@@ -205,6 +205,12 @@
     <string name="battery_saver_reminder_entry_purpose" translatable="false">battery_saver_reminder_entry</string>
     <string name="battery_saver_schedule_category_purpose" translatable="false">battery_saver_schedule_category</string>
 
+    <!-- Battery percentage position -->
+    <string name="clover_battery_percent_position_title">Percentage position</string>
+    <string name="clover_battery_percent_position_purpose">Choose whether the battery percentage is shown inside or beside the battery icon in the status bar</string>
+    <string name="clover_battery_percent_position_inside">Inside the icon</string>
+    <string name="clover_battery_percent_position_beside">Beside the icon</string>
+
     <!-- Preference and settings suggestion title text for screen off UDFPS [CHAR LIMIT=60]-->
     <string name="ambient_display_screen_off_udfps_title">Always on Fingerprint</string>
     <!-- Summary text for screen off UDFPS [CHAR LIMIT=NONE]-->

@@ -123,5 +123,15 @@
         <item>1</item>
         <item>2</item>
     </string-array>
+    
+    <!-- Battery percentage position -->
+    <string-array name="clover_battery_percent_position_entries">
+        <item>@string/clover_battery_percent_position_inside</item>
+        <item>@string/clover_battery_percent_position_beside</item>
+    </string-array>
+    <string-array name="clover_battery_percent_position_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
 
 </resources>

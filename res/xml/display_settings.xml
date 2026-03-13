@@ -190,6 +190,12 @@
             settings:controller="com.android.settings.display.ScreenResolutionController"/>
 
         <Preference
+            android:key="dynamic_island_settings"
+            android:title="@string/dynamic_island_title"
+            android:summary="@string/dynamic_island_summary"
+            android:fragment="com.android.settings.display.DynamicIslandSettings" />
+
+        <Preference
             android:key="gpu_composition_apps"
             android:title="@string/use_gpu_for_screen_composition_title"
             android:summary="@string/use_gpu_for_screen_composition_summary"

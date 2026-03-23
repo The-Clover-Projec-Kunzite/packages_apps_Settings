@@ -314,4 +314,117 @@
     <string name="proximity_wake_title">Evitar ativação acidental</string>
     <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar a tela</string>
 
+    <!-- Spoofing -->
+    <string name="spoofing_title">Simulação (Spoofing)</string>
+    <string name="spoofing_summary">Play Integrity, identidade do dispositivo e ajustes por app</string>
+    <string name="spoofing_integrity_category">Integridade</string>
+    <string name="cert_overlay_title">Simular propriedades certificadas</string>
+    <string name="cert_overlay_summary">Campos de compilação para o Play Services e a Play Store. O Play Services reinicia ao alterar</string>
+    <string name="spoofing_identity_category">Identidade do dispositivo</string>
+    <string name="spoofing_app_specific_category">Ajustes específicos por app</string>
+    <string name="tricky_store_title">TrickStore</string>
+    <string name="tricky_store_summary">Keybox e apps alvo para atestado</string>
+    <string name="play_integrity_fix_title">Play Integrity Fix</string>
+    <string name="play_integrity_fix_summary">Fingerprint e campos de compilação enviados ao DroidGuard</string>
+    <string name="spoofing_pixel_props_title">Propriedades do Pixel</string>
+    <string name="spoofing_pixel_props_summary">Simular apps selecionados como um Pixel</string>
+    <string name="pixel_props_fetch_catalog">Baixe um catálogo de fingerprints primeiro. A lista de modelos vem desse catálogo.</string>
+    <string name="spoofing_photos_title">Google Fotos</string>
+    <string name="spoofing_photos_summary">Simular o Google Fotos como um Pixel XL</string>
+    <string name="spoofing_reset_defaults_title">Restaurar padrões</string>
+    <string name="spoofing_reset_defaults_dialog_title">Restaurar configurações de simulação?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Isso limpa a configuração do Play Integrity e a substituição do patch de segurança, e restaura a lista padrão de alvos. O keybox e as chaves de ativação são mantidos.</string>
+    <string name="spoofing_reset_defaults_confirm">Restaurar</string>
+    <string name="spoofing_reset_defaults_done">Configurações de simulação restauradas</string>
+    <string name="pif_no_config">Sem configuração</string>
+    <string name="pif_active_model">Ativo: <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_fetch">Buscar fingerprint do Pixel</string>
+    <string name="pif_import">Importar configuração</string>
+    <string name="pif_delete">Excluir configuração</string>
+    <string name="pif_delete_title">Excluir configuração?</string>
+    <string name="pif_delete_message">O fingerprint salvo será removido.</string>
+    <string name="pif_imported">Configuração importada</string>
+    <string name="pif_fetched_model">Fingerprint obtido para <xliff:g id="model" example="Pixel 6a">%1$s</xliff:g></string>
+    <string name="pif_wipe_playstore_title">Limpar dados da Play Store?</string>
+    <string name="pif_wipe_playstore_message">Aplicar este fingerprint funciona melhor com uma sessão nova na Play Store. Limpar os dados da Play Store agora? Isso desconecta sua conta e limpa o cache local e a fila de downloads.</string>
+    <string name="pif_wipe_confirm">Limpar dados</string>
+    <string name="pif_failed">Falhou: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="pif_invalid_fingerprint">Formato de fingerprint inválido</string>
+    <string name="pif_no_devices">Nenhum dispositivo encontrado</string>
+    <string name="pif_select_device">Selecionar dispositivo</string>
+    <string name="pif_recommended">Recomendado</string>
+    <string name="pif_advanced">Simulação avançada</string>
+    <string name="pif_spoof_build_title">Simular campos de compilação</string>
+    <string name="pif_spoof_build_summary">Enviar os campos Build do fingerprint para o DroidGuard</string>
+    <string name="pif_spoof_props_title">Simular propriedades do sistema</string>
+    <string name="pif_spoof_props_summary">Enviar ID de compilação, patch e identidade de produto do fingerprint para o DroidGuard</string>
+    <string name="pif_spoof_provider_title">Simular provedor do keystore</string>
+    <string name="pif_spoof_provider_summary">Fazer falhar solicitações de cadeia de certificados do DroidGuard. Deixe desligado ao usar um keybox</string>
+    <string name="pif_spoof_signature_title">Simular assinatura da ROM</string>
+    <string name="pif_spoof_signature_summary">Assinatura experimental enviada ao DroidGuard</string>
+    <string name="pif_vending_finger_title">Fingerprint da Play Store</string>
+    <string name="pif_vending_finger_summary">Também enviar o fingerprint para a Play Store. Limpe os dados da Play Store após alterar isso</string>
+    <string name="pif_vending_finger_wipe_message">A Play Store mantém o fingerprint anterior nos dados dela. Limpar os dados da Play Store para aplicar esta alteração? Isso desconecta sua conta e limpa o cache local e a fila de downloads.</string>
+    <string name="pif_vending_finger_custom">Fingerprint personalizado da Play Store: <xliff:g id="fingerprint" example="google/bluejay/...">%1$s</xliff:g></string>
+    <string name="pif_vending_sdk_title">Simular SDK da Play Store</string>
+    <string name="pif_vending_sdk_summary">Enviar SDK 32 para a Play Store. Nunca acima do SDK real. Deixe desligado, exceto para testes</string>
+    <string name="pif_fields">Campos do fingerprint</string>
+    <string name="pif_edit_value">Editar <xliff:g id="field" example="MODEL">%1$s</xliff:g></string>
+    <string name="pif_value_empty">O valor não pode ficar vazio</string>
+    <string name="pif_value_integer">Deve ser um número inteiro</string>
+    <string name="ts_no_keybox">Nenhum keybox instalado</string>
+    <string name="ts_keybox_installed">Keybox instalado</string>
+    <string name="ts_keybox_user">Keybox importado por você</string>
+    <string name="ts_import_keybox">Importar keybox</string>
+    <string name="ts_delete_keybox">Excluir keybox</string>
+    <string name="ts_delete_keybox_title">Excluir keybox?</string>
+    <string name="ts_delete_keybox_message">O keybox instalado será removido.</string>
+    <string name="ts_keybox_imported">Keybox importado</string>
+    <string name="ts_wipe_playstore_message">A Play Store guarda vereditos de integridade em cache. Limpar os dados dela agora para o novo keybox ter efeito? Isso desconecta sua conta e limpa o cache local e a fila de downloads.</string>
+    <string name="ts_keybox_deleted">Keybox excluído</string>
+    <string name="ts_targets">Apps alvo</string>
+    <string name="spoof_target_count"><xliff:g id="count" example="8">%1$d</xliff:g> apps</string>
+    <string name="ts_import_targets">Importar lista de alvos</string>
+    <string name="ts_targets_imported">Lista de alvos importada</string>
+    <string name="ts_patch">Substituição do patch de segurança</string>
+    <string name="ts_patch_summary_unset">Não definido. O atestado usa o patch do dispositivo</string>
+    <string name="ts_patch_stale"><xliff:g id="date" example="2024-01-01">%1$s</xliff:g> (mais de um ano)</string>
+    <string name="ts_patch_custom">Patch por pacote</string>
+    <string name="ts_patch_invalid">Use AAAA-MM-DD, um modelo AAAA-MM-05 ou blocos por pacote</string>
+    <string name="ts_failed">Falhou: <xliff:g id="error" example="timeout">%1$s</xliff:g></string>
+    <string name="ts_choose_mode">Modo do alvo</string>
+    <string name="ts_mode_off">Sem alvo</string>
+    <string name="ts_mode_auto">Automático</string>
+    <string name="ts_mode_leaf">Leaf hack</string>
+    <string name="ts_mode_cert">Geração de certificado</string>
+    <string name="ts_mode_skip">Ignorar</string>
+    <string name="pp_enable">Simular propriedades do Pixel</string>
+    <string name="pp_model">Simular como</string>
+    <string name="pp_targets">Apps alvo</string>
+    <string name="spoof_show_system">Mostrar apps do sistema</string>
+    <string name="spoof_filter">Filtrar</string>
+    <string name="spoof_no_apps">Nenhum app correspondente</string>
+
+    <!-- Play Store detach -->
+    <string name="play_store_detach_title">Ocultar apps da Play Store</string>
+
+    <!-- Dynamic island -->
+    <string name="dynamic_island_title">Ilha Dinâmica</string>
+    <string name="dynamic_island_summary">Mostrar mídia e outras atividades em uma pílula ao redor do recorte da câmera</string>
+    <string name="dynamic_island_features_title">Recursos</string>
+    <string name="dynamic_island_media_controls_title">Controles de mídia</string>
+    <string name="dynamic_island_media_controls_summary">Mostrar controles de reprodução e capa na ilha</string>
+    <string name="dynamic_island_flashlight_title">Lanterna</string>
+    <string name="dynamic_island_flashlight_summary">Mostrar o status da lanterna na ilha quando estiver ativada</string>
+    <string name="dynamic_island_live_scores_title">Placares ao vivo</string>
+    <string name="dynamic_island_live_scores_summary">Mostrar placares esportivos ao vivo na ilha para apps que enviam notificação de placar</string>
+    <string name="dynamic_island_lyrics_title">Mostrar letras</string>
+    <string name="dynamic_island_lyrics_summary">Mostrar letras em apps compatíveis em um cartão abaixo do cartão de música na ilha</string>
+    <string name="dynamic_island_footer_title">Sobre a Ilha Dinâmica</string>
+    <string name="dynamic_island_intro">Ative a Ilha Dinâmica e escolha os recursos que você quer no bloco central.</string>
+    <string name="dynamic_island_battery_title">Bateria e carregamento</string>
+    <string name="dynamic_island_battery_summary">Mostrar status de carregamento e alertas de bateria fraca na ilha</string>
+    <string name="dynamic_island_bluetooth_title">Dispositivos Bluetooth</string>
+    <string name="dynamic_island_bluetooth_summary">Mostrar dispositivos Bluetooth conectados e nível de bateria na ilha</string>
+
 </resources>

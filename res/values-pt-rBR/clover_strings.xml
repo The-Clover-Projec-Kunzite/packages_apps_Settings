@@ -424,5 +424,7 @@
     <string name="dynamic_island_battery_summary">Exibir status de carregamento e alertas de bateria fraca na ilha</string>
     <string name="dynamic_island_bluetooth_title">Dispositivos Bluetooth</string>
     <string name="dynamic_island_bluetooth_summary">Exibir dispositivos Bluetooth conectados e seus níveis de bateria na Ilha</string>
+    <string name="dynamic_island_vpn_title">Conexão VPN</string>
+    <string name="dynamic_island_vpn_summary">Mostrar status da VPN conectada na ilha</string>
 
 </resources>

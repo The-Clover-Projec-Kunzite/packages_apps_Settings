@@ -445,5 +445,7 @@
     <string name="dynamic_island_battery_summary">Show charging status and low battery alerts in island</string>
     <string name="dynamic_island_bluetooth_title">Bluetooth devices</string>
     <string name="dynamic_island_bluetooth_summary">Show connected Bluetooth devices and battery level in island</string>
+    <string name="dynamic_island_vpn_title">VPN connection</string>
+    <string name="dynamic_island_vpn_summary">Show active VPN connection status in island</string>
 
 </resources>

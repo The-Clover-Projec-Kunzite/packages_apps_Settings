@@ -426,5 +426,7 @@
     <string name="dynamic_island_bluetooth_summary">Exibir dispositivos Bluetooth conectados e seus níveis de bateria na Ilha</string>
     <string name="dynamic_island_vpn_title">Conexão VPN</string>
     <string name="dynamic_island_vpn_summary">Mostrar status da VPN conectada na ilha</string>
+    <string name="dynamic_island_hotspot_title">Ponto de acesso</string>
+    <string name="dynamic_island_hotspot_summary">Mostrar o status do ponto de acesso ativo e dispositivos conectados na ilha</string>
 
 </resources>

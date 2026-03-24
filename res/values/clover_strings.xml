@@ -447,5 +447,7 @@
     <string name="dynamic_island_bluetooth_summary">Show connected Bluetooth devices and battery level in island</string>
     <string name="dynamic_island_vpn_title">VPN connection</string>
     <string name="dynamic_island_vpn_summary">Show active VPN connection status in island</string>
+    <string name="dynamic_island_hotspot_title">Hotspot</string>
+    <string name="dynamic_island_hotspot_summary">Show active hotspot status and connected devices in island</string>
 
 </resources>

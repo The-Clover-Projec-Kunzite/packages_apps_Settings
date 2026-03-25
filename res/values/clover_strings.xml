@@ -449,5 +449,7 @@
     <string name="dynamic_island_vpn_summary">Show active VPN connection status in island</string>
     <string name="dynamic_island_hotspot_title">Hotspot</string>
     <string name="dynamic_island_hotspot_summary">Show active hotspot status and connected devices in island</string>
+    <string name="dynamic_island_download_title">Downloads</string>
+    <string name="dynamic_island_download_summary">Show active download progress in island</string>
 
 </resources>

@@ -428,5 +428,7 @@
     <string name="dynamic_island_vpn_summary">Mostrar status da VPN conectada na ilha</string>
     <string name="dynamic_island_hotspot_title">Ponto de acesso</string>
     <string name="dynamic_island_hotspot_summary">Mostrar o status do ponto de acesso ativo e dispositivos conectados na ilha</string>
+    <string name="dynamic_island_download_title">Downloads</string>
+    <string name="dynamic_island_download_summary">Mostrar progresso de downloads ativos na ilha</string>
 
 </resources>

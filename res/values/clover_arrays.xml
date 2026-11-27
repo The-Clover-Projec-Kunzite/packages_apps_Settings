@@ -96,4 +96,21 @@
         <item>es-US</item>
     </array>
 
+    <string-array name="clover_aod_timeout_entries">
+        <item>@string/clover_aod_timeout_never</item>
+        <item>@string/clover_aod_timeout_10_seconds</item>
+        <item>@string/clover_aod_timeout_30_seconds</item>
+        <item>@string/clover_aod_timeout_1_minute</item>
+        <item>@string/clover_aod_timeout_2_minutes</item>
+        <item>@string/clover_aod_timeout_5_minutes</item>
+    </string-array>
+    <string-array name="clover_aod_timeout_values" translatable="false">
+        <item>0</item>
+        <item>10000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+    </string-array>
+
 </resources>

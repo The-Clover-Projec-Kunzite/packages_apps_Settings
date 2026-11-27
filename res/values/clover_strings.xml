@@ -311,4 +311,13 @@
     <string name="screen_capture_controls_title">Screen capture controls</string>
     <string name="screen_capture_controls_summary">Manage how screenshots work. You can hide capture status and allow screenshots in protected apps. In some cases, this may lead to privacy leaks.</string>
 
+    <string name="clover_aod_timeout_title">AOD timeout</string>
+    <string name="clover_aod_timeout_purpose">Choose how long Always-on display stays on after the phone goes to sleep.</string>
+    <string name="clover_aod_timeout_never">Never</string>
+    <string name="clover_aod_timeout_10_seconds">10 seconds</string>
+    <string name="clover_aod_timeout_30_seconds">30 seconds</string>
+    <string name="clover_aod_timeout_1_minute">1 minute</string>
+    <string name="clover_aod_timeout_2_minutes">2 minutes</string>
+    <string name="clover_aod_timeout_5_minutes">5 minutes</string>
+
 </resources>

@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2024-2026 The Clover Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Tela Sobre o telefone, rótulo do item de status -->
+    <string name="clover_firmware_version">Versão da Clover</string>
+
+    <!-- Responsável pela manutenção do Clover -->
+    <string name="clover_maintainer">Mantenedor</string>
+
+    <!-- Depuração do Android como root -->
+    <string name="adb_enable_root">Depuração como root</string>
+    <string name="adb_enable_summary_root">Permitir executar a depuração do Android como root</string>
+
+    <!-- [CHAR LIMIT=NONE] Tela de informações do dispositivo. Contagem regressiva de toques para ativar as opções do desenvolvedor -->
+    <string name="show_dev_countdown_cm">{count, plural,
+      =1      {Falta # passo para ativar as opções do desenvolvedor.}
+      other   {Faltam # passos para ativar as opções do desenvolvedor.}
+    }</string>
+    <!-- [CHAR LIMIT=NONE] Tela de informações do dispositivo. Confirmação de que as opções do desenvolvedor foram ativadas -->
+    <string name="show_dev_on_cm">Você ativou as opções do desenvolvedor!</string>
+    <!-- [CHAR LIMIT=NONE] Tela de informações do dispositivo. Não precisa mais tocar, já está ativado -->
+    <string name="show_dev_already_cm">Não é necessário, você já ativou as opções do desenvolvedor.</string>
+
+    <!-- Toque duplo para suspender na barra de status ou tela de bloqueio -->
+    <string name="status_bar_double_tap_to_sleep_title">Toque para desligar a tela</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Toque duas vezes na barra de status ou na tela de bloqueio para desligar a tela</string>
+
+    <!-- Ativar ao conectar na tomada -->
+    <string name="wake_when_plugged_or_unplugged_title">Ligar a tela ao conectar</string>
+    <string name="wake_when_plugged_or_unplugged_summary">Ligar a tela ao conectar ou desconectar uma fonte de energia</string>
+
+    <!-- Mensagem exibida no diálogo de cadastro de impressão digital para localizar o sensor -->
+    <string name="fingerprint_enroll_find_sensor_message_front" product="tablet">Localize o sensor de impressão digital na frente do tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="device">Localize o sensor de impressão digital na frente do dispositivo.</string>
+    <string name="fingerprint_enroll_find_sensor_message_front" product="default">Localize o sensor de impressão digital na frente do telefone.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="tablet">Localize o sensor de impressão digital na parte traseira do tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="device">Localize o sensor de impressão digital na parte traseira do dispositivo.</string>
+    <string name="fingerprint_enroll_find_sensor_message_rear" product="default">Localize o sensor de impressão digital na parte traseira do telefone.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="tablet">Localize o sensor de impressão digital na lateral do tablet.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="device">Localize o sensor de impressão digital na lateral do dispositivo.</string>
+    <string name="fingerprint_enroll_find_sensor_message_side" product="default">Localize o sensor de impressão digital na lateral do telefone.</string>
+
+    <!-- Mensagem exibida quando o usuário toca no ícone da tela em vez do sensor de impressão digital real -->
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="tablet">Toque no sensor na frente do tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="device">Toque no sensor na frente do dispositivo.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_front" product="default">Toque no sensor na frente do telefone.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="tablet">Toque no sensor na parte traseira do tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="device">Toque no sensor na parte traseira do dispositivo.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_rear" product="default">Toque no sensor na parte traseira do telefone.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="tablet">Toque no sensor na lateral do tablet.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="device">Toque no sensor na lateral do dispositivo.</string>
+    <string name="fingerprint_enroll_touch_dialog_message_side" product="default">Toque no sensor na lateral do telefone.</string>
+
+    <!-- Brilho automático de ajuste único -->
+    <string name="auto_brightness_one_shot_title">Brilho automático de ajuste único</string>
+    <string name="auto_brightness_one_shot_summary">O ajuste de brilho ocorrerá apenas no momento em que a tela for ligada</string>
+
+    <!-- Notificações flutuantes -->
+    <string name="heads_up_notifications_enabled_title">Notificações flutuantes</string>
+    <string name="heads_up_notifications_enabled_summary">Exibir notificações prioritárias em uma pequena janela flutuante</string>
+
+    <!-- Mensagem de aviso para a configuração do cartão SD -->
+    <string name="storage_warning_internal">Aviso: esta opção pode não funcionar corretamente ou causar perda de dados e, por isso, não é recomendada!</string>
+
+    <!-- Tela de localização, rótulo da caixa de seleção do GPS assistido -->
+    <string name="assisted_gps">Usar GPS assistido</string>
+    <!-- Tela de localização, resumo do GPS assistido -->
+    <string name="assisted_gps_summary">Baixa da internet dados de assistência de satélites, o que pode melhorar bastante o desempenho na inicialização do GPS. Em chamadas de emergência, o GPS assistido é sempre permitido.</string>
+
+    <!-- Informações da bateria: Tecnologia -->
+    <string name="battery_technology">Tecnologia</string>
+
+    <!-- Informações da bateria: Saúde -->
+    <string name="battery_health">Saúde</string>
+    <string name="battery_health_good">Boa</string>
+    <string name="battery_health_overheat">Superaquecimento</string>
+    <string name="battery_health_dead">Inutilizada</string>
+    <string name="battery_health_over_voltage">Sobretensão</string>
+    <string name="battery_health_unspecified_failure">Falha não especificada</string>
+    <string name="battery_health_cold">Fria</string>
+    <string name="battery_health_unknown">Desconhecida</string>
+
+    <!-- Informações da bateria: Temperatura -->
+    <string name="battery_temperature">Temperatura</string>
+
+    <!-- Informações da bateria: Tensão -->
+    <string name="battery_voltage">Tensão</string>
+
+    <!-- Informações da bateria: Contador de carga -->
+    <string name="battery_charge_counter_summary">%1$d mAh</string>
+
+    <!-- Informações da bateria: Capacidade de projeto -->
+    <string name="battery_design_capacity">Capacidade de projeto</string>
+    <string name="battery_design_capacity_summary">%1$d mAh</string>
+
+    <!-- Informações da bateria: Capacidade máxima -->
+    <string name="battery_maximum_capacity">Capacidade máxima</string>
+    <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+
+    <!-- Tema preto para o modo escuro -->
+    <string name="berry_black_theme_title">Preto puro</string>
+    <string name="berry_black_theme_summary">Fundo preto puro para o tema escuro</string>
+
+    <!-- Clique para captura parcial de tela -->
+    <string name="click_partial_screenshot_title">Clique para captura parcial</string>
+    <string name="click_partial_screenshot_summary">Pressione rapidamente Diminuir volume e Liga/Desliga para fazer uma captura parcial de tela</string>
+
+    <!-- Gestos do botão liga/desliga para lanterna -->
+    <string name="torch_long_press_power_gesture_title">Pressionar e segurar para ligar a lanterna</string>
+    <string name="torch_long_press_power_gesture_desc">Ligar a lanterna pressionando e segurando o botão liga/desliga com a tela desligada</string>
+    <string name="torch_long_press_power_timeout_title">Desligar a lanterna automaticamente</string>
+    <string name="torch_long_press_power_timeout_never">Nunca</string>
+    <string name="torch_long_press_power_timeout_1min">1 minuto</string>
+    <string name="torch_long_press_power_timeout_2min">2 minutos</string>
+    <string name="torch_long_press_power_timeout_5min">5 minutos</string>
+    <string name="torch_long_press_power_timeout_10min">10 minutos</string>
+
+    <!-- Barra de status -->
+    <string name="icon_manager_title">Ícones da barra de status</string>
+    <string name="icon_manager_summary">Controlar a visibilidade dos ícones da barra de status</string>
+
+    <!-- 5G inteligente -->
+    <string name="smart_5g_title">5G inteligente</string>
+    <string name="smart_5g_summary">Alterna automaticamente entre 5G e 4G para reduzir o consumo de bateria</string>
+
+    <!-- Controle de música pelos botões de volume -->
+    <string name="volume_button_music_control_title">Controle de reprodução</string>
+    <string name="volume_button_music_control_summary">Com a tela desligada, pressionar e segurar as teclas de volume pula faixas de música</string>
+
+    <!-- Opções de vibração durante a chamada -->
+    <string name="incall_vibration_category">Opções de vibração durante a chamada</string>
+    <string name="incall_vibrate_connect_title">Vibrar ao conectar</string>
+    <string name="incall_vibrate_call_wait_title">Vibrar em chamada em espera</string>
+    <string name="incall_vibrate_disconnect_title">Vibrar ao desconectar</string>
+
+    <!-- Taxa de atualização -->
+    <string name="refresh_rate_title">Taxa de atualização</string>
+    <string name="refresh_rate_summary_vrr_off">%d Hz</string>
+    <string name="refresh_rate_summary_vrr_on">%d Hz (Adaptável)</string>
+    <string name="refresh_rate_vrr_title">Taxa de atualização adaptável</string>
+    <string name="refresh_rate_vrr_summary">Reduz automaticamente a taxa de atualização quando a tela está ociosa, para economizar energia. Pode causar cintilação ou alteração de cores em algumas telas</string>
+    <string name="refresh_rate_footer">Uma taxa de atualização mais alta deixa a tela mais fluida, mas aumenta o consumo de energia</string>
+    <string name="keywords_refresh_rate">atualização, taxa, fluidez, fluido, pico, 60hz, 90hz, 120hz, 144hz, 165hz</string>
+
+    <!-- Taxa de atualização na economia de bateria -->
+    <string name="battery_saver_refresh_rate_title">Reduzir taxa de atualização</string>
+    <string name="battery_saver_refresh_rate_summary">Usar taxa de atualização de 60 Hz para economizar energia quando a Economia de bateria estiver ativada</string>
+
+    <!-- Economia de bateria -->
+    <string name="adaptive_battery_entry_purpose">Permite ativar ou desativar a Bateria adaptável, que otimiza o uso de bateria dos apps com base nos padrões de uso do telefone para prolongar a duração da bateria.</string>
+    <string name="adaptive_battery_management_enabled_purpose">Indica se a Bateria adaptável está ativada para otimizar o uso de bateria com base nos padrões de uso dos apps.</string>
+    <string name="adaptive_battery_switch_title">Usar Bateria adaptável</string>
+    <string name="basic_battery_saver_title">Economia de bateria padrão</string>
+    <string name="basic_battery_saver_summary">Limita efeitos visuais e atividades em segundo plano. Ativa o tema escuro, se ainda não estiver ativado.</string>
+    <string name="basic_battery_saver_purpose">Ativa o modo Economia de bateria padrão, que limita efeitos visuais e atividades em segundo plano</string>
+    <string name="battery_saver_reminder_category">Lembretes</string>
+    <string name="battery_saver_reminder_switch_title">Lembretes da Economia de bateria</string>
+    <string name="battery_saver_reminder_switch_summary">Receba lembretes quando a bateria estiver fraca</string>
+    <string name="battery_saver_schedule_category">Programação</string>
+    <string name="battery_saver_schedule_switch_title">Ativar com base no nível da bateria</string>
+    <string name="battery_saver_schedule_switch_summary">A Economia de bateria é ativada quando a carga chega ao nível definido por você</string>
+    <string name="battery_saver_schedule_purpose">Permite configurar as programações da Economia de bateria, incluindo a ativação automática com base na porcentagem da bateria e a desativação automática quando carregada, além de gerenciar os lembretes de bateria fraca.</string>
+    <string name="battery_schedule_title">Programação e lembretes</string>
+    <string name="battery_schedule_summary">Gerenciar quando a Economia de bateria é ativada</string>
+    <string name="extreme_battery_saver_title">Economia de bateria extrema</string>
+    <string name="extreme_battery_saver_summary">Inclui todas as alterações listadas acima. Também pausa apps não essenciais e suas notificações.</string>
+    <string name="extreme_battery_saver_purpose">Ativa o modo Economia de bateria extrema, que pausa apps e notificações não essenciais</string>
+    <string name="low_power_mode_reminder_enabled_purpose">Indica se devem ser recebidos lembretes de notificação quando a bateria estiver fraca</string>
+
+    <!-- Título para impressão digital com tela desligada (UDFPS) [CHAR LIMIT=60]-->
+    <string name="ambient_display_screen_off_udfps_title">Desbloqueio por impressão digital com a tela desligada</string>
+    <!-- Resumo para impressão digital com tela desligada (UDFPS) [CHAR LIMIT=NONE]-->
+    <string name="ambient_display_screen_off_udfps_summary">Use o desbloqueio por impressão digital mesmo com a tela desligada.</string>
+
+    <!-- Ponto de acesso -->
+    <string name="wifi_hotspot_hidden_ssid_title">Rede oculta</string>
+    <string name="wifi_hotspot_hidden_ssid_summary">O nome do seu ponto de acesso móvel não aparecerá na lista de redes WLAN disponíveis.</string>
+    <string name="wifi_hotspot_client_manager_title">Dispositivos conectados</string>
+    <string name="wifi_hotspot_client_manager_summary">Listar e gerenciar os dispositivos conectados ao ponto de acesso</string>
+    <string name="wifi_hotspot_client_manager_list_only_summary">Listar os dispositivos conectados ao ponto de acesso</string>
+    <string name="wifi_hotspot_client_limit_title">Limite de dispositivos conectados</string>
+    <string name="wifi_hotspot_blocked_clients_list_title">Dispositivos bloqueados</string>
+    <string name="wifi_hotspot_connected_clients_list_title">Dispositivos conectados</string>
+    <string name="wifi_hotspot_block_client_dialog_title">Bloquear dispositivo</string>
+    <string name="wifi_hotspot_block_client_dialog_text">Esta ação desconectará \"<xliff:g id="device_name">%1$s</xliff:g>\" deste dispositivo e o adicionará à lista de bloqueio</string>
+    <string name="wifi_hotspot_unblock_client_dialog_title">Desbloquear dispositivo</string>
+    <string name="wifi_hotspot_unblock_client_dialog_text">O dispositivo \"<xliff:g id="device_name">%1$s</xliff:g>\" poderá se conectar a este ponto de acesso</string>
+    <string name="wifi_hotspot_client_manager_footer_text">Nenhum cliente disponível no momento. Os dispositivos conectados e bloqueados serão listados aqui quando estiverem disponíveis.</string>
+
+    <!-- Som do obturador de captura de tela -->
+    <string name="screenshot_shutter_sound_title">Som de captura de tela</string>
+
+    <!-- Ações globais -->
+    <string name="global_actions_advanced_reboot_title">Ativar reinicialização avançada</string>
+    <string name="global_actions_advanced_reboot_summary">Mostrar opções de recovery e bootloader no menu de energia</string>
+
+    <!-- Deslizar com três dedos para capturar a tela -->
+    <string name="three_finger_gesture">Deslizar para capturar a tela</string>
+    <string name="three_finger_gesture_summary">Deslize para baixo com três dedos para fazer uma captura de tela</string>
+
+    <!-- Barra de status - Tráfego de rede -->
+    <string name="network_traffic_settings_title">Monitor de tráfego de rede</string>
+    <string name="network_traffic_settings_summary">Mostrar os níveis atuais de tráfego de rede na barra de status</string>
+    <string name="network_traffic_mode_title">Modo de exibição</string>
+    <string name="network_traffic_mode_disable">Desativado</string>
+    <string name="network_traffic_mode_up">Somente envio</string>
+    <string name="network_traffic_mode_down">Somente download</string>
+    <string name="network_traffic_mode_all">Envio e download</string>
+    <string name="network_traffic_autohide">Ocultar automaticamente</string>
+    <string name="network_traffic_autohide_summary">Ocultar o monitor de tráfego quando não houver atividade</string>
+    <string name="network_traffic_units_title">Unidades de medida de tráfego</string>
+    <string name="network_traffic_units_kilobits">Quilobits por segundo (kb/s)</string>
+    <string name="network_traffic_units_megabits">Megabits por segundo (Mb/s)</string>
+    <string name="network_traffic_units_kilobytes">Quilobytes por segundo (kB/s)</string>
+    <string name="network_traffic_units_megabytes">Megabytes por segundo (MB/s)</string>
+    <string name="network_traffic_units_auto">Automático (kB/s ou MB/s)</string>
+
+    <!-- QR expressivo -->
+    <string name="wifi_qr_code_animation_control">pausar a animação</string>
+
+    <!-- Atualizações do sistema -->
+    <string name="play_application_detail_indication_summary">Verificar atualizações</string>
+    <string name="play_application_update_entry_title">Atualizações de apps</string>
+    <string name="software_update_banner_checking">Verificando atualizações…</string>
+    <string name="software_update_banner_up_to_date">Seu dispositivo está atualizado</string>
+    <string name="software_update_banner_update_available">Atualizações disponíveis</string>
+    <string name="software_update_can_be_updated_header">Deixe seu Pixel ainda melhor</string>
+    <string name="software_update_entry_title">Atualizações de software</string>
+    <string name="software_update_pending_update_summary">Atualização pendente</string>
+    <string name="software_update_settings_v2_purpose">Oferece um painel centralizado para monitorar e iniciar atualizações do sistema operacional, dos componentes do sistema Google Play e dos aplicativos instalados, a fim de garantir a segurança e o desempenho do dispositivo.</string>
+    <string name="software_update_up_to_date_header">Seu Pixel está atualizado</string>
+    <string name="software_update_up_to_specific_date_summary">Atualizado em %1$s</string>
+    <string name="system_update_entry_title">Atualização do sistema</string>
+
+    <!-- Seletor de idioma -->
+    <string name="clear_search_query_description">Limpar consulta</string>
+    <string name="language_picker_page">Página do seletor de idioma</string>
+    <string name="search_region">Pesquisar regiões</string>
+    <string name="search_region_page">Página de pesquisa de regiões</string>
+
+    <!-- Opções de ativação do Ambient -->
+    <string name="doze_gesture_ambient_title">Exibir tela ambiente</string>
+    <string name="doze_gesture_ambient_summary">Exibir a Tela ambiente em vez de ativar completamente a tela</string>
+    <string name="gesture_wake_ambient">Exibir tela ambiente</string>
+    <string name="gesture_wake">Ativar completamente</string>
+
+    <!-- Ativação do Doze -->
+    <string name="doze_enabled_title">Tela ambiente</string>
+    <string name="doze_enabled_summary">Define se a funcionalidade do pacote doze será ativada</string>
+
+    <!-- Doze com toque duplo -->
+    <string name="double_tap_title">Toque duplo para veriricar</string>
+    <string name="doze_double_tap_title">Toque duas vezes para verificar o telefone</string>
+    <string name="doze_double_tap_summary">Toque duas vezes na tela para verificar as notificações</string>
+
+    <!-- Forçar LTE_CA -->
+    <string name="force_lte_ca_title">Agregação de portadoras (LTE-A)</string>
+    <string name="force_lte_ca_summary">Melhora a velocidade do 4G combinando as faixas de frequência compatíveis</string>
+
+    <!-- Substituir restrição de localização simulada -->
+    <string name="override_mock_location_title">Ignorar restrição de localização simulada</string>
+    <string name="override_mock_location_summary">Quando ativado, os apps não conseguem detectar localizações simuladas</string>
+
+    <!-- Configurações de apps com notch -->
+    <string name="app_display_cutout_title">Apps em tela cheia</string>
+    <string name="app_display_cutout_summary">Escolha quais apps podem se estender até a área do notch</string>
+
+    <!-- Composição por GPU por app -->
+    <string name="use_gpu_for_screen_composition_title">Usar GPU para composição da tela</string>
+    <string name="use_gpu_for_screen_composition_summary">Selecione os apps que devem desativar as sobreposições de hardware durante o uso</string>
+
+    <!-- Ocultar captura de tela e ignorar status de janela segura -->
+    <string name="screen_capture_controls_title">Controles de captura de tela</string>
+    <string name="screen_capture_controls_summary">Gerencie como as capturas de tela funcionam. Você pode ocultar o status de captura e permitir capturas em apps protegidos. Em alguns casos, isso pode causar vazamentos de privacidade.</string>
+
+</resources>

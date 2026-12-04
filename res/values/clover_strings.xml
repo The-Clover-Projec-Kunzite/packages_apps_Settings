@@ -320,4 +320,9 @@
     <string name="clover_aod_timeout_2_minutes">2 minutes</string>
     <string name="clover_aod_timeout_5_minutes">5 minutes</string>
 
+    <string name="clover_volume_panel_position_title">Volume panel position</string>
+    <string name="clover_volume_panel_position_default">Device default</string>
+    <string name="clover_volume_panel_position_left">Left</string>
+    <string name="clover_volume_panel_position_right">Right</string>
+
 </resources>

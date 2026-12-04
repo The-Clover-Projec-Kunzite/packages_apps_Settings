@@ -113,4 +113,15 @@
         <item>300000</item>
     </string-array>
 
+    <string-array name="clover_volume_panel_position_entries">
+        <item>@string/clover_volume_panel_position_default</item>
+        <item>@string/clover_volume_panel_position_left</item>
+        <item>@string/clover_volume_panel_position_right</item>
+    </string-array>
+    <string-array name="clover_volume_panel_position_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
 </resources>

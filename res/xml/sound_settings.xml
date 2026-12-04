@@ -107,6 +107,16 @@
             android:order="-130"
             settings:userRestriction="no_adjust_volume"
             settings:controller="com.android.settings.notification.AssistantVolumePreferenceController"/>
+
+        <ListPreference
+            android:key="volume_panel_position"
+            android:title="@string/clover_volume_panel_position_title"
+            android:dialogTitle="@string/clover_volume_panel_position_title"
+            android:entries="@array/clover_volume_panel_position_entries"
+            android:entryValues="@array/clover_volume_panel_position_values"
+            android:order="-125"
+            android:persistent="false"
+            settings:controller="com.android.settings.notification.VolumePanelPositionPreferenceController"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <!-- Vibrations and haptics category -->

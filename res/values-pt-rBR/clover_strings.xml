@@ -406,4 +406,23 @@
     <!-- Ocultar apps da Play Store -->
     <string name="play_store_detach_title">Ocultar apps da Play Store</string>
 
+    <!-- Ilha dinâmica -->
+    <string name="dynamic_island_title">Ilha dinâmica</string>
+    <string name="dynamic_island_summary">Exibe mídias e outras atividades em uma cápsula ao redor do recorte da câmera</string>
+    <string name="dynamic_island_features_title">Recursos</string>
+    <string name="dynamic_island_media_controls_title">Controles de mídia</string>
+    <string name="dynamic_island_media_controls_summary">Exibe os controles de reprodução e a capa da mídia na ilha</string>
+    <string name="dynamic_island_flashlight_title">Lanterna</string>
+    <string name="dynamic_island_flashlight_summary">Exibe o status da lanterna na ilha quando ela está ativada</string>
+    <string name="dynamic_island_live_scores_title">Placar ao vivo</string>
+    <string name="dynamic_island_live_scores_summary">Exibe placares esportivos em tempo real na ilha para aplicativos que oferecem notificações de placares ao vivo</string>
+    <string name="dynamic_island_lyrics_title">Exibir letras</string>
+    <string name="dynamic_island_lyrics_summary">Exibe as letras de músicas em aplicativos compatíveis, em um cartão abaixo do cartão de música na ilha</string>
+    <string name="dynamic_island_footer_title">Sobre a Ilha dinâmica</string>
+    <string name="dynamic_island_intro">Ative a Ilha dinâmica e escolha os recursos que deseja exibir na cápsula central.</string>
+    <string name="dynamic_island_battery_title">Bateria e carregamento</string>
+    <string name="dynamic_island_battery_summary">Exibir status de carregamento e alertas de bateria fraca na ilha</string>
+    <string name="dynamic_island_bluetooth_title">Dispositivos Bluetooth</string>
+    <string name="dynamic_island_bluetooth_summary">Exibir dispositivos Bluetooth conectados e seus níveis de bateria na Ilha</string>
+
 </resources>
